@@ -79,7 +79,7 @@ Dokumenterte resultater:
 - [Google Shopping](https://arcads.no/artikler/google-shopping/): Slik blir Shopping lønnsomt — feed, produktgrupper, margin-måling
 - [Hva er UGC?](https://arcads.no/artikler/hva-er-ugc/): Innholdet som ser ut som en venn har laget det — og derfor selger
 - [Slik lager vi motion-annonser med AI](https://arcads.no/artikler/motion-annonser-med-ai/): Hele arbeidsflyten for motion-annonser med norsk voiceover, musikk og Remotion, med maler og sjekkliste
-- [Facebook-annonsering](https://arcads.no/artikler/facebook-annonsering/): Pris, boost-fella og det som faktisk funker (Facebook + Instagram = samme system)
+- [Facebook-annonsering: hva det koster i Norge](https://arcads.no/artikler/facebook-annonsering/): Pris per 1 000 visninger, per klikk, per henvendelse og per salg fra ti norske kontoer (sept.–des. 2026), Oslo mot resten av landet, november mot oktober, budsjett og Boost.
 - [Annonsere på Google](https://arcads.no/artikler/annonsere-pa-google/): Slik fungerer det, hva det koster og de tre vanligste pengeslukene
 - [Hva koster Google Ads i Norge?](https://arcads.no/artikler/hva-koster-google-ads/): Klikkpriser, lønnsomhetsregnestykket og hva drift koster
 - [Hva er en god ROAS?](https://arcads.no/artikler/hva-er-en-god-roas/): Breakeven ROAS = 1/bruttomargin — og hvorfor POAS ofte er ærligere
