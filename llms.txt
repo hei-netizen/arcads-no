@@ -77,7 +77,7 @@ Dokumenterte resultater:
 
 - [Digital markedsføring](https://arcads.no/artikler/digital-markedsforing/): Kanalene ærlig vurdert + rekkefølgen som funker
 - [Google Shopping](https://arcads.no/artikler/google-shopping/): Slik blir Shopping lønnsomt — feed, produktgrupper, margin-måling
-- [Hva er UGC?](https://arcads.no/artikler/hva-er-ugc/): Innholdet som ser ut som en venn har laget det — og derfor selger
+- [Hva er UGC?](https://arcads.no/artikler/hva-er-ugc/): Hva UGC og UGC-creator betyr, og video mot bilde i 1 633 annonser fra ti norske Meta-kontoer (sept.–des. 2026): video fikk 55 % av pengene, men ga ikke alltid billigere kunder.
 - [Slik lager vi motion-annonser med AI](https://arcads.no/artikler/motion-annonser-med-ai/): Hele arbeidsflyten for motion-annonser med norsk voiceover, musikk og Remotion, med maler og sjekkliste
 - [Facebook-annonsering: hva det koster i Norge](https://arcads.no/artikler/facebook-annonsering/): Pris per 1 000 visninger, per klikk, per henvendelse og per salg fra ti norske kontoer (sept.–des. 2026), Oslo mot resten av landet, november mot oktober, budsjett og Boost.
 - [Annonsere på Google](https://arcads.no/artikler/annonsere-pa-google/): Slik fungerer det, hva det koster og de tre vanligste pengeslukene
