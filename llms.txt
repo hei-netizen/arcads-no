@@ -80,7 +80,7 @@ Dokumenterte resultater:
 - [Hva er UGC?](https://arcads.no/artikler/hva-er-ugc/): Hva UGC og UGC-creator betyr, og video mot bilde i 1 633 annonser fra ti norske Meta-kontoer (sept.–des. 2026): video fikk 55 % av pengene, men ga ikke alltid billigere kunder.
 - [Slik lager vi motion-annonser med AI](https://arcads.no/artikler/motion-annonser-med-ai/): Hele arbeidsflyten for motion-annonser med norsk voiceover, musikk og Remotion, med maler og sjekkliste
 - [Facebook-annonsering: hva det koster i Norge](https://arcads.no/artikler/facebook-annonsering/): Pris per 1 000 visninger, per klikk, per henvendelse og per salg fra ti norske kontoer (sept.–des. 2026), Oslo mot resten av landet, november mot oktober, budsjett og Boost.
-- [Annonsere på Google](https://arcads.no/artikler/annonsere-pa-google/): Slik fungerer det, hva det koster og de tre vanligste pengeslukene
+- [Annonsere på Google](https://arcads.no/artikler/annonsere-pa-google/): Oppsett steg for steg, og tall fra fem norske leadkontoer (15.09–13.12.2026): Google viste søket bak 57 % av søkepengene, søk på eget navn var 4 % av kostnaden og 22 % av konverteringene, frasesamsvar 295 kr mot 443 kr for fleksibelt samsvar per konvertering
 - [Hva koster Google Ads i Norge?](https://arcads.no/artikler/hva-koster-google-ads/): Klikkpriser, lønnsomhetsregnestykket og hva drift koster
 - [Hva er en god ROAS?](https://arcads.no/artikler/hva-er-en-god-roas/): Breakeven ROAS = 1/bruttomargin — og hvorfor POAS ofte er ærligere
 - [Google Ads eller Meta Ads?](https://arcads.no/artikler/google-ads-eller-meta-ads/): Google fanger etterspørsel, Meta skaper den — når du bør starte med hva
