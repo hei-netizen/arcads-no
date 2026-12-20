@@ -59,10 +59,10 @@
 .hb .lf-ta.bad{border-color:#B42318}
 .hb .cm:has(.cm-logo){grid-template-columns:56px 1fr}
 .hb .cm-av.cm-logo{width:56px;height:56px;border-radius:14px;padding:6px;margin-top:22px}
-@media (max-width:640px){.hb .g-cnt{display:none}
-.hb .cm:has(.cm-logo){grid-template-columns:44px 1fr}
+@media (max-width:640px){.hb .cm:has(.cm-logo){grid-template-columns:44px 1fr}
 .hb .cm-av.cm-logo{width:44px;height:44px;border-radius:11px;padding:4px}
-.hb .chat-top b{white-space:nowrap}}
+.hb .chat-top b{white-space:nowrap}
+.hb .chat-top:has(.g-rate) b{display:none}}
 .hb .cm-who{display:flex;gap:8px;align-items:baseline;font-size:13px;margin:0 0 6px 4px}
 .hb .cm-who b{font-weight:600}
 .hb .cm-who span{color:var(--faint);font-size:12px}
