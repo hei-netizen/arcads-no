@@ -60,6 +60,8 @@ Dokumenterte resultater:
 - [Markedsføring for eiendomsmeglere](https://arcads.no/markedsforing-for-eiendomsmeglere/): Hvor kundene leter, kanalvalg, lead-regnestykke, sesong, vanlige feil, første 30 dager
 - [Google Ads for tjenestebedrifter](https://arcads.no/google-ads-for-tjenestebedrifter/): Leads-kontoer for renhold, håndverk, flytting, klinikker, B2B — ekte CPL-tall
 - [Google Ads for renholdsbedrifter](https://arcads.no/google-ads-for-renholdsbedrifter/): 163 kr per lead over 9 regioner, 202 kr flyttevask Oslo
+- [Markedsføring for renholdsfirma](https://arcads.no/markedsforing-for-renholdsfirma/): Google eller Facebook per tjeneste, klikkpris 20–28 kr (2026), ventilasjonsrens 63 av 85 henvendelser fra Meta, riktig telling av henvendelser
+- [Markedsføring for takfirma](https://arcads.no/markedsforing-for-takfirma/): 14–22 kr per klikk for takvask (mars–des. 2026), hva de beste takvideoene gjør, kalkulator for hva en henvendelse kan koste
 - [Google Ads for flyttebyrå](https://arcads.no/google-ads-for-flyttebyra/): 413 kr per booking i Oslo, retargeting 310 kr
 - [Annonsering for klinikker](https://arcads.no/annonsering-for-klinikker/): Tannlege, fysioterapi og estetikk — regler for helsereklame, oppsett per behandling
 - [Google Ads for flere lokasjoner](https://arcads.no/google-ads-for-flere-lokasjoner/): Én kampanje per region, én landingsside per by; CPL 145–341 kr mellom regioner
