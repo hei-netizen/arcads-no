@@ -47,6 +47,22 @@
 .hb .chat-body{padding:24px 22px 28px;display:flex;flex-direction:column;gap:22px}
 .hb .cm{position:relative;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
 .hb .cm-av{width:38px;height:38px;border-radius:50%;background:var(--tint);color:var(--green-text);font:600 13px/38px "Geist",sans-serif;text-align:center;margin-top:20px}
+.hb .cm-logo{background:#fff;border:1px solid var(--line-soft);overflow:hidden;display:grid;place-items:center;padding:5px;box-sizing:border-box}
+.hb .cm-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.hb .g-rate{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--faint);text-decoration:none;white-space:nowrap}
+.hb .g-rate:hover{color:var(--ink)}
+.hb .g-stars{color:#E8A317;letter-spacing:1px;font-size:13px}
+.hb .cm-src{color:#B7800B!important}
+.hb .lf-ta{width:100%;min-height:96px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font:inherit;font-size:17px;line-height:1.45;color:var(--ink);resize:vertical;box-sizing:border-box}
+.hb .lf-ta::placeholder{color:#9A9C97}
+.hb .lf-ta:focus{outline:2px solid var(--deep);outline-offset:1px;border-color:var(--deep)}
+.hb .lf-ta.bad{border-color:#B42318}
+.hb .cm:has(.cm-logo){grid-template-columns:56px 1fr}
+.hb .cm-av.cm-logo{width:56px;height:56px;border-radius:14px;padding:6px;margin-top:22px}
+@media (max-width:640px){.hb .g-cnt{display:none}
+.hb .cm:has(.cm-logo){grid-template-columns:44px 1fr}
+.hb .cm-av.cm-logo{width:44px;height:44px;border-radius:11px;padding:4px}
+.hb .chat-top b{white-space:nowrap}}
 .hb .cm-who{display:flex;gap:8px;align-items:baseline;font-size:13px;margin:0 0 6px 4px}
 .hb .cm-who b{font-weight:600}
 .hb .cm-who span{color:var(--faint);font-size:12px}

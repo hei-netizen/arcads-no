@@ -35,29 +35,29 @@
   var HOOK='https://hook.eu1.make.com/ftpj27p6hovtjk94x4hzt16yc6i9oroi';
   var SRC='arcads-'+location.pathname.replace(/\//g,'-').replace(/^-|-$/g,'');
   var btn=document.getElementById('leadBtn'),sent=false;
-  var T=EN?{step:'Step ',of:' of 2',site:'Enter your website, for example company.com',bud:'Pick roughly how much you spend on ads.',chk:'Check the highlighted fields.',sending:'Sending...',again:'Send me the proposal',fail:'Something went wrong. Try again, or email victor@arcads.no'}
-         :{step:'Steg ',of:' av 2',site:'Skriv inn nettsiden, for eksempel bedriften.no',bud:'Velg omtrent hvor mye dere bruker på annonser.',chk:'Sjekk feltene som er markert.',sending:'Sender...',again:'Send meg forslaget',fail:'Noe gikk galt. Prøv igjen, eller send en mail til victor@arcads.no'};
+  var T=EN?{step:'Step ',of:' of 2',site:'Enter your website, for example company.com',bud:'Pick roughly how much you spend on ads.',com:'Tell us briefly what you do and what you are looking for.',chk:'Check the highlighted fields.',sending:'Sending...',again:'Send me the proposal',fail:'Something went wrong. Try again, or email victor@arcads.no'}
+         :{step:'Steg ',of:' av 2',site:'Skriv inn nettsiden, for eksempel bedriften.no',bud:'Velg omtrent hvor mye dere bruker på annonser.',com:'Skriv kort hva dere driver med og hva dere ser etter.',chk:'Sjekk feltene som er markert.',sending:'Sender...',again:'Send meg forslaget',fail:'Noe gikk galt. Prøv igjen, eller send en mail til victor@arcads.no'};
   var st1=f.querySelector('[data-step="1"]'),st2=f.querySelector('[data-step="2"]'),e1=document.getElementById('lfErr1'),e2=document.getElementById('lfErr2');
   function ok(){location.href=EN?'/en/takk/':'/takk/';}
   function go(n){st1.classList.toggle('on',n===1);st2.classList.toggle('on',n===2);document.getElementById('lfStepTxt').textContent=T.step+n+T.of;document.getElementById('lfBar').style.transform='scaleX('+(n/2)+')';if(window.innerWidth>640)(n===1?f.website:f.name).focus();}
   function bad(el,on){el.classList.toggle('bad',on);}
   var url=function(v){return /\.[a-z]{2,}/i.test(v);};
   document.getElementById('lfNext').addEventListener('click',function(){
-    var v=f.website.value.trim(),b=f.querySelector('input[name=budget]:checked');
+    var v=f.website.value.trim(),c=f.comment?f.comment.value.trim():'xxxxxxxxxx';
     bad(f.website,!url(v));
     if(!url(v)){e1.textContent=T.site;f.website.focus();return;}
-    if(!b){e1.textContent=T.bud;return;}
+    if(f.comment)bad(f.comment,c.length<10);if(c.length<10){e1.textContent=T.com;f.comment.focus();return;}
     e1.textContent='';go(2);
   });
-  f.website.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();document.getElementById('lfNext').click();}});
+  f.website.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(f.comment)f.comment.focus();else document.getElementById('lfNext').click();}});
   document.getElementById('lfBack').addEventListener('click',function(){go(1);});
   f.addEventListener('submit',function(ev){
     ev.preventDefault();if(sent)return;
     if(st1.classList.contains('on')){document.getElementById('lfNext').click();return;}
     if(f.company.value){sent=true;ok();return;}
-    var nm=f.name.value.trim(),em=f.email.value.trim(),ph=f.phone.value.replace(/\s/g,''),emOk=/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em),phOk=ph.replace(/\D/g,'').length>=8,ms=f.comment?f.comment.value.trim():'x',msOk=ms.length>=3;
-    bad(f.name,!nm);bad(f.email,!emOk);bad(f.phone,!phOk);if(f.comment)bad(f.comment,!msOk);
-    if(!nm||!emOk||!phOk||!msOk){e2.textContent=T.chk;return;}
+    var nm=f.name.value.trim(),em=f.email.value.trim(),ph=f.phone.value.replace(/\s/g,''),emOk=/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em),phOk=ph.length===0||ph.replace(/\D/g,'').length>=8,ms=f.comment?f.comment.value.trim():'',bOk=!!f.querySelector('input[name=budget]:checked');
+    bad(f.name,!nm);bad(f.email,!emOk);bad(f.phone,!phOk);
+    if(!bOk){e2.textContent=T.bud;return;}if(!nm||!emOk||!phOk){e2.textContent=T.chk;return;}
     e2.textContent='';
     var bv=(f.querySelector('input[name=budget]:checked')||{}).value||'';
     sent=true;btn.disabled=true;btn.querySelector('.lbl').textContent=T.sending;
