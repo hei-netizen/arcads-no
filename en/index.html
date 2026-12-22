@@ -1009,6 +1009,22 @@ fbq('track','PageView');
   .hx-res{padding:16px}
 }
 @media (prefers-reduced-motion:reduce){.hx-res,.hx-step,.hx-list li i{animation:none!important}}
+
+.burn{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:40px;background:var(--deep);color:#fff;border-radius:var(--r-card);padding:64px;overflow:hidden}
+.burn h2{color:#fff;text-align:left;margin:0 0 20px;text-wrap:balance}
+.burn p{font-size:18px;line-height:1.6;color:rgba(255,255,255,.78);margin:0 0 14px;max-width:44ch}
+.burn p.burn-us{color:#fff}
+.burn .btn{margin-top:18px}
+.burn-q{margin:34px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;line-height:1.55;color:rgba(255,255,255,.85);max-width:46ch}
+.burn-q cite{display:block;margin-top:6px;font-style:normal;font-size:13.5px;color:rgba(255,255,255,.6)}
+.burn-fan{position:relative;height:400px}
+.burn-fan img{position:absolute;left:50%;top:50%;width:236px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -22px rgba(0,0,0,.7)}
+.burn-fan img:nth-child(1){transform:translate(-98%,-50%) rotate(-7deg)}
+.burn-fan img:nth-child(2){transform:translate(-2%,-50%) rotate(7deg)}
+.burn-fan img:nth-child(3){transform:translate(-50%,-50%)}
+@media (max-width:1080px){.burn{padding:44px;gap:24px}.burn-fan img{width:190px}}
+@media (max-width:860px){.burn{grid-template-columns:minmax(0,1fr);padding:32px 24px 36px;gap:28px}.burn p{font-size:16.5px}.burn-fan{height:240px}.burn-fan img{width:150px}.burn-q{margin-top:26px}}
+@media (max-width:420px){.burn{padding:30px 20px 34px}.burn .btn{font-size:14px;padding:6px 16px 6px 6px;gap:8px;white-space:normal;max-width:100%}.burn .btn .ic{width:32px;height:32px}}
 </style>
 </head>
 <body>
@@ -1119,20 +1135,15 @@ fbq('track','PageView');
 </section>
 <section class="aud" id="for-hvem">
   <div class="wrap">
-    <div class="center"><h2 class="rv">Online store or service business?</h2><p class="lede rv">We build it differently, because what you need is different.</p></div>
-    <div class="aud-grid">
-      <a class="aud-c rv" href="/en/artikler/google-shopping/">
-        <span class="aud-k">Online store</span><div class="aud-tick" aria-hidden="true"><span style="--i:0"><i></i>New order <b>NOK 689</b></span><span style="--i:1"><i></i>New order <b>NOK 1,249</b></span><span style="--i:2"><i></i>New order <b>NOK 412</b></span><span style="--i:3"><i></i>New order <b>NOK 896</b></span></div>
-        <h3>More sales that actually make a profit.</h3>
-        <ul><li>The ads are steered by what you actually keep, not just revenue</li><li>Your products show up when people search for them on Google</li><li>Every purchase is counted once, so the numbers add up</li></ul>
-        <div class="aud-f"><span>Mokki · Leid.no · QualiPet · Redz</span><em>+127% profit year over year for Mokki</em></div>
-      </a>
-      <a class="aud-c rv" href="/en/markedsforing-for-tjenestebedrifter/">
-        <span class="aud-k">Leads</span><div class="aud-tick" aria-hidden="true"><span style="--i:0"><i></i>New lead · <b>Oslo</b></span><span style="--i:1"><i></i>New lead · <b>Bergen</b></span><span style="--i:2"><i></i>New lead · <b>Trondheim</b></span><span style="--i:3"><i></i>New lead · <b>Kristiansand</b></span></div>
-        <h3>More inquiries, without the cost per customer running away from you.</h3>
-        <ul><li>Ads in the cities where you actually work</li><li>Dedicated pages with a form that makes it easy to get in touch</li><li>We count inquiries and phone calls, not clicks</li></ul>
-        <div class="aud-f"><span>Utvendig Renhold · Veldigrent · Badstugutta</span><em>549 leads in 90 days for Utvendig Renhold</em></div>
-      </a>
+    <div class="burn rv">
+      <div>
+        <h2>Been burned by ads before?</h2>
+        <p>Often someone sets up the ads, and then not much else happens. The invoice still arrives.</p>
+        <p class="burn-us">With us, more than ten new ads go live every week, and you only pay us once they have made you money.</p>
+        <a class="btn light" href="#book"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>See what it would look like for you</a>
+        <blockquote class="burn-q">“I worked with 6-7 other agencies before we were recommended Arcads. There is a before and an after we started working with them.”<cite>Thommy Tellefsen, Leid.no, Google review translated from Norwegian</cite></blockquote>
+      </div>
+      <div class="burn-fan"><img src="/img/wall/leid-2.webp" alt="Ad for Leid.no" width="480" height="600" loading="lazy"><img src="/img/wall/bg-5.webp" alt="Ad for Badstugutta" width="480" height="600" loading="lazy"><img src="/img/wall/mokki-4.webp" alt="Ad for Mokki" width="480" height="600" loading="lazy"></div>
     </div>
   </div>
 </section>

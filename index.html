@@ -1008,6 +1008,22 @@ fbq('track','PageView');
   .hx-res{padding:16px}
 }
 @media (prefers-reduced-motion:reduce){.hx-res,.hx-step,.hx-list li i{animation:none!important}}
+
+.burn{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:40px;background:var(--deep);color:#fff;border-radius:var(--r-card);padding:64px;overflow:hidden}
+.burn h2{color:#fff;text-align:left;margin:0 0 20px;text-wrap:balance}
+.burn p{font-size:18px;line-height:1.6;color:rgba(255,255,255,.78);margin:0 0 14px;max-width:44ch}
+.burn p.burn-us{color:#fff}
+.burn .btn{margin-top:18px}
+.burn-q{margin:34px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;line-height:1.55;color:rgba(255,255,255,.85);max-width:46ch}
+.burn-q cite{display:block;margin-top:6px;font-style:normal;font-size:13.5px;color:rgba(255,255,255,.6)}
+.burn-fan{position:relative;height:400px}
+.burn-fan img{position:absolute;left:50%;top:50%;width:236px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px -22px rgba(0,0,0,.7)}
+.burn-fan img:nth-child(1){transform:translate(-98%,-50%) rotate(-7deg)}
+.burn-fan img:nth-child(2){transform:translate(-2%,-50%) rotate(7deg)}
+.burn-fan img:nth-child(3){transform:translate(-50%,-50%)}
+@media (max-width:1080px){.burn{padding:44px;gap:24px}.burn-fan img{width:190px}}
+@media (max-width:860px){.burn{grid-template-columns:minmax(0,1fr);padding:32px 24px 36px;gap:28px}.burn p{font-size:16.5px}.burn-fan{height:240px}.burn-fan img{width:150px}.burn-q{margin-top:26px}}
+@media (max-width:420px){.burn{padding:30px 20px 34px}.burn .btn{font-size:14px;padding:6px 16px 6px 6px;gap:8px;white-space:normal;max-width:100%}.burn .btn .ic{width:32px;height:32px}}
 </style>
 </head>
 <body>
@@ -1063,20 +1079,15 @@ fbq('track','PageView');
 </section>
 <section class="aud" id="for-hvem">
   <div class="wrap">
-    <div class="center"><h2 class="rv">Nettbutikk eller tjenestebedrift?</h2><p class="lede rv">Vi bygger det forskjellig, fordi det du trenger er forskjellig.</p></div>
-    <div class="aud-grid">
-      <a class="aud-c rv" href="/artikler/google-shopping/">
-        <span class="aud-k">Nettbutikk</span><div class="aud-tick" aria-hidden="true"><span style="--i:0"><i></i>Ny ordre <b>689 kr</b></span><span style="--i:1"><i></i>Ny ordre <b>1 249 kr</b></span><span style="--i:2"><i></i>Ny ordre <b>412 kr</b></span><span style="--i:3"><i></i>Ny ordre <b>896 kr</b></span></div>
-        <h3>Flere salg som faktisk gir overskudd.</h3>
-        <ul><li>Annonsene styres etter hva du sitter igjen med, ikke bare omsetning</li><li>Produktene dine dukker opp når folk søker etter dem på Google</li><li>Hvert kjøp telles én gang, så tallene stemmer</li></ul>
-        <div class="aud-f"><span>Mokki · Leid.no · QualiPet · Redz</span><em>+127 % profitt år over år for Mokki</em></div>
-      </a>
-      <a class="aud-c rv" href="/markedsforing-for-tjenestebedrifter/">
-        <span class="aud-k">Leads</span><div class="aud-tick" aria-hidden="true"><span style="--i:0"><i></i>Nytt lead · <b>Oslo</b></span><span style="--i:1"><i></i>Nytt lead · <b>Bergen</b></span><span style="--i:2"><i></i>Nytt lead · <b>Trondheim</b></span><span style="--i:3"><i></i>Nytt lead · <b>Kristiansand</b></span></div>
-        <h3>Flere henvendelser, uten at prisen per kunde løper fra deg.</h3>
-        <ul><li>Annonser i byene der dere faktisk jobber</li><li>Egne sider med skjema som gjør det lett å ta kontakt</li><li>Vi teller henvendelser og telefoner, ikke klikk</li></ul>
-        <div class="aud-f"><span>Utvendig Renhold · Veldigrent · Badstugutta</span><em>549 leads på 90 dager for Utvendig Renhold</em></div>
-      </a>
+    <div class="burn rv">
+      <div>
+        <h2>Har du brent deg på annonser før?</h2>
+        <p>Ofte setter noen opp annonsene, og så skjer det ikke så mye mer. Regningen kommer likevel.</p>
+        <p class="burn-us">Hos oss går over ti nye annonser live hver uke, og du betaler oss først når de har tjent deg penger.</p>
+        <a class="btn light" href="#book"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Se hvordan det ville sett ut for deg</a>
+        <blockquote class="burn-q">«Jeg har jobbet med 6-7 andre byråer før vi ble anbefalt Arcads. Det er en tidsepoke før og etter vi startet samarbeid med de.»<cite>Thommy Tellefsen, Leid.no, anmeldelse på Google</cite></blockquote>
+      </div>
+      <div class="burn-fan"><img src="/img/wall/leid-2.webp" alt="Annonse for Leid.no" width="480" height="600" loading="lazy"><img src="/img/wall/bg-5.webp" alt="Annonse for Badstugutta" width="480" height="600" loading="lazy"><img src="/img/wall/mokki-4.webp" alt="Annonse for Mokki" width="480" height="600" loading="lazy"></div>
     </div>
   </div>
 </section>
