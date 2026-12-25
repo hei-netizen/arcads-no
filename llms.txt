@@ -77,7 +77,7 @@ Dokumenterte resultater:
 - [Hva koster et lead i Norge?](https://arcads.no/artikler/hva-koster-et-lead-i-norge/): Ekte CPL-tall per bransje fra Google Ads-kontoer vi drifter (2026), med forbehold
 - [Resultatbasert eller fastpris?](https://arcads.no/artikler/resultatbasert-vs-fastpris-byra/): Insentivene bak de fire honorarmodellene, og når resultatbasert ikke passer
 
-- [Digital markedsføring](https://arcads.no/artikler/digital-markedsforing/): Kanalene ærlig vurdert + rekkefølgen som funker
+- [Digital markedsføring: pris og rekkefølge](https://arcads.no/artikler/digital-markedsforing/): Hva digital markedsføring koster i Norge (10 000–50 000 kr i måneden for små bedrifter ifølge Byråmatch), hva 10 000, 30 000 og 60 000 kr i annonser gir ved 534 kr per henvendelse (snitt i fem norske kontoer, sept.–nov. 2026), og hvordan tolv bedrifter fordeler pengene mellom Google og Meta.
 - [Google Shopping](https://arcads.no/artikler/google-shopping/): Slik blir Shopping lønnsomt — feed, produktgrupper, margin-måling
 - [Hva er UGC?](https://arcads.no/artikler/hva-er-ugc/): Hva UGC og UGC-creator betyr, og video mot bilde i 1 633 annonser fra ti norske Meta-kontoer (sept.–des. 2026): video fikk 55 % av pengene, men ga ikke alltid billigere kunder.
 - [Slik lager vi motion-annonser med AI](https://arcads.no/artikler/motion-annonser-med-ai/): Hele arbeidsflyten for motion-annonser med norsk voiceover, musikk og Remotion, med maler og sjekkliste

@@ -1473,37 +1473,116 @@ Etter 310 kr per booking på retargeting, 413 kr i snitt
 
 ---
 
-# Digital markedsføring: hva som faktisk flytter tall i 2026 | Arcads
+# Digital markedsføring: pris, kanaler og rekkefølge (2026) | Arcads
 URL: https://arcads.no/artikler/digital-markedsforing/
 
-Digital markedsføring: hva som faktisk flytter tall i 2026 | Arcads
+Digital markedsføring: pris, kanaler og rekkefølge (2026) | Arcads
 - -
 100% resultatbasert · Du betaler først når vi leverer
- Artikkel
-# Digital markedsføring, uten buzzordene.
- «Digital markedsføring» er blitt et ord som betyr alt og derfor ingenting. Her er kartet vi skulle ønske kundene våre hadde fått før de brukte penger — hvilke kanaler som finnes, hva de egentlig gjør, og rekkefølgen som funker.
- Av Victor Skretteberg , Arcads · 18. august 2026
- Kort svar: All digital markedsføring gjør én av to jobber: å bli funnet av folk som allerede leter (Google-søk), eller å bli lagt merke til av folk som ikke gjør det (Meta og sosiale medier). Rekkefølgen som funker er å rigge måling først, ta én kanal til lønnsomhet, så neste. Annonsebudsjettet setter du selv; norske byråer tar typisk 15 000–50 000 kr/mnd i fast honorar.
-## Det hele koker ned til to jobber
- Glem kanaloversiktene med tolv bokser et øyeblikk. All digital markedsføring gjør én av to jobber: å bli funnet av folk som allerede leter etter det du selger, eller å bli lagt merke til av folk som ikke gjør det. Alt annet er varianter av de to. Og fordelen med at det skjer digitalt, er at du kan måle nøyaktig hva hver krone skaper — hvis du gidder å rigge målingen. De fleste gidder ikke, og det er derfor de fleste synes «digital markedsføring ikke funker».
-## Kanalene, ærlig vurdert
- Google-annonsering er «bli funnet»-jobben på speed: du kjøper deg plass foran folk som søker etter det du selger, i dag. Raskeste vei til kunder som allerede vil kjøpe — begrenset bare av hvor mange som faktisk søker. Slik kommer du i gang.
- SEO er samme jobb, gratis per klikk — men den tar måneder til år å bygge, og Google skylder deg ingenting. Riktig som langsiktig investering, feil som plan for dette kvartalet.
- Meta-annonsering (Facebook og Instagram — samme system ) er «bli lagt merke til»-jobben: annonsene avbryter folk som ikke lette etter deg, så de må være gode nok til å fortjene oppmerksomheten. Nesten ubegrenset volum, men vinnes på innhold — ikke på innstillinger.
- Snapchat og TikTok er samme logikk som Meta med yngre publikum. Verdt å teste når Meta-maskinen først går rundt — ikke før.
- E-post er den mest undervurderte kanalen i lista: folk som allerede kjenner deg, koster nesten ingenting å nå igjen. Men den trenger påfyll av nye kunder fra kanalene over — e-postlista vokser ikke av seg selv.
- Innhold og sosiale medier (organisk) bygger tillit over tid, men er den vanligste tidsfellen for små bedrifter: mange poster tre ganger i uka i et år uten én målbar kunde. Gjør det fordi det støtter resten — ikke som hovedplan.
-## Rekkefølgen som funker
- Etter å ha overtatt en god del kontoer der ting ble gjort i feil rekkefølge, er oppskriften vår ganske kjedelig:
- - Måling først. Konverteringssporing som teller salg og henvendelser — ikke klikk. Uten dette er alt etterpå gjetning. (Da vi tok over Leid.no var sporingen ødelagt; å fikse den var det som gjorde all skalering etterpå trygg.)
- - Én betalt kanal til den er lønnsom. Søker folk etter deg: Google. Gjør de ikke: Meta. Hele vurderingen her. Mål mot din breakeven ROAS , ikke mot magefølelsen.
- - Så neste kanal. Kanalene forsterker hverandre — Meta skaper søk som Google fanger. Mokki endte med tre lønnsomme kanaler i parallell og +127 % profitt år over år. Men de startet ikke med tre.
- - E-post og organisk på toppen. Når det kommer jevnt med nye kunder inn, er det disse som øker livstidsverdien av dem.
- Den vanligste feilen? Å gjøre litt av alt samtidig. Et halvt Google-oppsett, sporadiske Instagram-poster og et nyhetsbrev i kvartalet taper alltid mot én kanal gjort skikkelig.
-## Hva det koster
- Annonsebudsjettet setter du selv — det finnes ingen minstepris hos Google eller Meta. Hjelpen er den variable kostnaden: norske byråer tar typisk 15 000–50 000 kr i måneden i fast honorar, uansett resultat. Vi valgte en annen modell: 100 % resultatbasert — leverer ikke annonsene, betaler du ikke. Ikke fordi vi er snille, men fordi det tvinger oss til å jobbe som om kontoen din var vår egen.
-## Kortversjonen
- Digital markedsføring er ikke tolv kanaler du «må være på». Det er to jobber, en håndfull verktøy, og en rekkefølge: mål først, én kanal til lønnsomhet, så neste. Vil du ha hjelp til å finne rekkefølgen for akkurat din bedrift? få en gratis videoanalyse — 30 minutter, og planen er din uansett.
+Artikkel
+# Digital markedsføring: hva det koster og hva du bør gjøre først
+Prisen på digital markedsføring består av to ting: annonsene og jobben med å drive dem. Her er hva begge koster i Norge, hva hver kanal gjør, og rekkefølgen vi setter opp for kundene våre. Tallene er fra kontoer vi drifter og fra Byråmatch.
+Av Victor Skretteberg, Arcads · Oppdatert 25. desember 2026 · 8 min lesing
+Kort svar: Digital markedsføring koster typisk 10 000–50 000 kr i måneden for en liten bedrift i Norge, ifølge Byråmatch (oktober 2026). Annonsebudsjettet og byråhonoraret er to forskjellige regninger. I fem norske kontoer vi drifter kostet en henvendelse fra Google-søk 534 kr i snitt fra september til november 2026. Da gir 10 000 kr i annonser rundt 19 henvendelser. Start med sporing og én kanal: Google hvis folk søker etter det du selger, Meta hvis de ikke gjør det.
+Rekkefølgen for de fleste
+Sett opp sporing først
+Én betalt kanal til den lønner seg: Google eller Meta
+Landingssider og retargeting
+Skaler det som lønner seg
+Mål hva hver krone gir
+## Hva digital markedsføring er
+Digital markedsføring er markedsføring som skjer i kanaler der du kan følge kunden fra annonse til kjøp: søkemotorer, sosiale medier, video, e-post og nettsiden din. Det som skiller den fra en annonse i lokalavisa, er at du kan se hva hver krone ga. Men bare hvis du har satt opp måling som teller salg og henvendelser. Den målbare delen, der annonsene styres etter salg og henvendelser, kalles performance marketing.
+Kanalene gjør én av to jobber. Noen fanger etterspørsel som finnes: folk skriver «flyttevask Oslo» i Google, og du står der. Andre skaper etterspørsel: folk scroller Instagram uten å lete etter noe, og annonsen din får dem til å ville ha det. Hvilken jobb du trenger mest, avgjør hvor du bør starte.
+## Hva koster digital markedsføring?
+Du betaler to regninger. Den ene er annonsebudsjettet, som går rett til Google og Meta. Den andre er jobben: noen må sette opp sporing, lage annonser og følge med på kontoen hver uke. Får du et pristilbud fra et byrå, spør om annonsebudsjettet er med.
+### Hva byrået koster
+Tjeneste | Typisk pris
+Drift av Google Ads | 3 000–8 000 kr i måneden
+SEO | 8 000–25 000 kr i måneden
+Sosiale medier | 8 000–20 000 kr i måneden
+Rådgivning per time | 950–1 500 kr
+Små bedrifter, samlet | 10 000–50 000 kr i måneden
+Kilde: Byråmatch, oppdatert oktober 2026. Byråmatch drives av byrået Digstra AS. I en artikkel fra april 2026 oppgir de opptil 15 000 kr i måneden for Google Ads-drift, eller 10–20 % av annonsebudsjettet, og 5 000–25 000 kr i oppstart. De skriver også at byråer i Oslo og Bergen typisk er 20–30 % dyrere enn i Trondheim og Stavanger.
+### Hva du får for 10 000, 30 000 og 60 000 kr i annonser
+Regnestykket bruker snittet fra fem norske kontoer vi drifter, som alle lever av henvendelser. Fra september til november 2026 kostet et klikk i Google-søk 33 kr, og en henvendelse kostet 534 kr. Søk på bedriftens eget navn er holdt utenfor.
+Annonser i måneden | Klikk | Henvendelser | Med byråhonorar | Per henvendelse, alt medregnet
+10 000 kr | ca. 300 | ca. 19 | 13 000–18 000 kr | ca. 690–960 kr
+30 000 kr | ca. 910 | ca. 56 | 33 000–38 000 kr | ca. 590–680 kr
+60 000 kr | ca. 1 820 | ca. 112 | 63 000–68 000 kr | ca. 560–610 kr
+Byråhonoraret er 3 000–8 000 kr, det Byråmatch oppgir for Google Ads-drift. Oppstart kommer i tillegg. Med et lite budsjett blir honoraret en stor del av prisen per kunde. Derfor lønner det seg ofte å drive kontoen selv de første månedene. Her er hva en liten bedrift bør gjøre selv.
+Bruk tabellen til å se størrelsesordenen. En henvendelse kostet 242 kr i den billigste av de fem kontoene, og flere tusen i den dyreste. Den billigste kontoen står for rundt 60 % av henvendelsene og trekker snittet ned. Den dyreste hadde bare fire henvendelser fra søk, så det tallet er usikkert. I den billigste kan Google telle samme person mer enn én gang, så prisen der er litt høyere i virkeligheten. Regnestykket forutsetter også at det er nok søk å kjøpe. Prisen per henvendelse, bransje for bransje.
+### Hvor stort budsjett trenger du?
+Google og Meta har ingen reell minstepris. Men smart budgivning trenger data: Google trenger rundt 15–30 konverteringer på 30 dager i en kampanje for å styre budene godt, og Meta rundt 50 i uka per annonsesett. Regn baklengs. Koster en henvendelse 534 kr og du vil ha 30 i måneden, trenger du rundt 16 000 kr i måneden til den ene kampanjen.
+Kontoene må gås gjennom hver uke: søketermer, negative søkeord, budsjett og nye annonser. Gjør du det selv, bør du sette av 2–3 timer i uka. Kjøper du det, betaler du enten et fast honorar, timer, en prosent av budsjettet, eller en andel av resultatet. Forskjellen på modellene.
+Vi tar 5–10 % av verdien annonsene skaper, ikke en fast månedspris. Det lønner seg for oss når andelen blir rundt 20–30 000 kr i måneden, så vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Slik regnes det ut.
+## Slik fordeler tolv bedrifter pengene
+Vi så på annonsekontoene til tolv norske bedrifter vi jobber med, fra september til november 2026. Åtte av dem lever av henvendelser, og fire er nettbutikker. Tallene gjelder Google og Meta, og bare kontoene vi har tilgang til.
+ - Halvparten bruker én kanal. Tre annonserer bare på Google, tre bare på Meta, og seks bruker begge.
+ - De store bruker flere kanaler. Fem av de seks med størst budsjett bruker både Google og Meta. Blant de seks minste gjør én det.
+ - Ingen fast fordeling. Hos de seks som bruker begge, går mellom 27 og 85 % av pengene til Meta.
+Har du et lite budsjett, er det altså vanlig å holde seg til én kanal. Tolv bedrifter er et lite utvalg, og fordelingen viser hva de gjør. Den sier ikke hva som er riktig for deg. Slik velger du mellom Google og Meta.
+## Kanalene sammenlignet
+Kanal | Jobben den gjør | Passer når | Typisk kostnad i Norge
+Google Søk | Fanger folk som søker nå | Folk søker etter tjenesten eller produktet ditt | 7–113 kr per søkeklikk i åtte kontoer vi drifter
+Google Shopping | Produktannonser med bilde og pris | Nettbutikk med ryddig produktfeed | 4–11 kr per klikk i tre nettbutikker vi drifter
+Facebook / Instagram (Meta) | Skaper etterspørsel, lokalt og visuelt | Visuelt produkt, lokal tjeneste, retargeting | 98–228 kr per 1 000 visninger og 6–25 kr per klikk i ni kontoer vi drifter
+Snapchat | Vertikal video i en app folk åpner hver dag | Forbrukerprodukter og lokale tjenester. I Norge når Snap bredt, også 30–50 år | Lav klikkpris, krever eget vertikalt videoinnhold
+YouTube | Video før og under det folk ser | Produkter som må forklares, retargeting | Betaler per visning, billig rekkevidde, krevende å måle
+LinkedIn | Når folk etter jobbtittel og bedrift | B2B med høy kundeverdi | Dyrest per klikk, sjelden lønnsomt for små bedrifter
+TikTok | Algoritmestyrt video | Produkter som kan vises frem på 15 sekunder | Billig rekkevidde, ustabil konvertering
+Tallene for Google og Meta er fra kontoene vi drifter, september–november 2026, uten søk på bedriftens eget navn. Vi kjører ikke annonser på LinkedIn eller TikTok, så der har vi ingen egne tall.
+### Google Søk: der de fleste tjenestebedrifter bør starte
+Når folk søker etter det du selger, har de allerede bestemt seg for å kjøpe. Du skal bare bli valgt. Derfor er Google Søk førstevalget for de fleste tjenestebedrifter vi jobber med. For Utvendig Renhold (fasade- og takvask) kjører vi egne kampanjer i ni regioner. Det ga 549 leads på 90 dager (juni–september 2026), og prisen per lead varierte fra 145 til 341 kr mellom regionene for samme tjeneste. Hadde alt ligget i én nasjonal kampanje, ville budsjettet ikke kunnet flyttes dit leadsene var billigst. Slik kommer du i gang med Google.
+### Google Shopping og Performance Max: for nettbutikker
+Selger du produkter på nett, er Shopping ofte kanalen med høyest avkastning, fordi kunden ser bilde og pris før klikket. Mokki (solbriller for barn) annonserer med Google Ads i Norge, Tyskland og Danmark, og kunden oppgir +127 % profitt år over år. Performance Max har i dag kanalrapport, søketermer og negative søkeord på kampanjenivå, så det er ikke lenger en svart boks. Men du må faktisk lese rapportene. Mer om Shopping.
+### Facebook og Instagram: når etterspørselen må skapes
+Meta-annonser avbryter folk som ikke lette etter deg, så innholdet må være godt nok til å stoppe dem. Her vinner du på innhold og testing mer enn på målgruppeinnstillinger. Meta trenger rundt 50 konverteringer i uka per annonsesett for å komme ut av læringsfasen, og det bør styre hvor mange annonsesett du deler budsjettet på. Vi lager Meta-annonser for blant andre Badstugutta, Utvendig Renhold og en tannklinikk i England. Slik setter du opp Facebook-annonsering.
+### Snapchat, YouTube og TikTok: lag nummer to
+Snapchat blir ofte avfeid som en kanal for tenåringer. I Norge når den bredt, også folk mellom 30 og 50. Da vi drev annonsene for Leid.no (utleie av hengere), kjørte vi Snapchat ved siden av Google og Meta, og kontoen endte på 4,73x ROAS på tvers av kanalene. YouTube og TikTok gir billig rekkevidde, men er vanskeligere å måle på salg. Test dem når den første kanalen er lønnsom, ikke før.
+### LinkedIn: bare når kundeverdien er høy
+LinkedIn er den eneste kanalen der du kan målrette etter jobbtittel, og klikkprisen er deretter. For B2B-salg der én kunde er verdt hundretusener kan det forsvares. For de fleste små og mellomstore bedrifter er Google-søk på det kunden kaller tjenesten et bedre sted å starte. Mer om B2B-markedsføring.
+### E-post og organisk innhold
+E-post er den billigste kanalen du har, fordi du når folk som allerede kjenner deg. Men lista vokser bare hvis de andre kanalene fyller den. Organiske poster på sosiale medier bygger tillit over tid, men er sjelden det som gir en liten bedrift nye kunder denne måneden. Bruk dem til å støtte annonsene, ikke som hovedplan.
+## Synlighet på nett: start med søkevolumet
+Før du velger kanal, sjekk hvor mange som faktisk søker etter det du selger. Søkeordplanleggeren i Google Ads er gratis og viser omtrentlig antall søk i måneden for «[tjeneste] [by]». Søker noen hundre i måneden i området ditt, finnes det etterspørsel du kan kjøpe deg inn i. Er tallet nær null, må etterspørselen skapes, og da er Meta en bedre start enn Google.
+Tre ting gir synlighet uten annonsebudsjett:
+ - Google Business Profile med tjenester, åpningstider, bilder og anmeldelser. Det er den som vises i kartet når noen søker lokalt.
+ - Én side per tjeneste på nettsiden, med pris eller prisanslag og det folk lurer på før de tar kontakt. Det er i praksis det meste av lokal SEO.
+ - Innhold på sosiale medier som viser arbeidet deres, med ekte bilder fra jobbene.
+Alle tre tar måneder før de virker, og de skalerer ikke som annonser. Kombinasjonen er det som fungerer: annonser gir kunder nå, organisk synlighet gjør dem billigere over tid.
+Vil du se hva vi ville gjort for deg? Send oss nettsiden, så får du et gratis forslag til annonser og landingsside.
+Få forslaget →
+## Rekkefølgen vi følger
+ - Sporing først. Konverteringssporing i Google Ads, Meta Pixel med Conversions API, GA4 og sporing av samtaler. Det skal telle salg og henvendelser, ikke klikk. Da vi tok over Leid.no, telte sporingen langt flere kjøp enn det som faktisk skjedde. Alt vi gjorde etterpå hvilte på at det ble rettet først.
+ - Én betalt kanal til den er lønnsom. Google hvis folk søker, Meta hvis de ikke gjør det. Hele vurderingen her. Mål mot din breakeven ROAS. Rapporterer du konverteringsverdi inkludert MVA, må breakeven ganges med 1,25.
+ - Landingssider per tjeneste eller område. Konverteringsraten på siden er ofte den største spaken du har. For Utvendig Renhold har vi laget egne landingssider per lokasjon, så den som søker i én by lander på en side om den byen.
+ - Retargeting. Folk som besøkte siden uten å ta kontakt, er de billigste å hente tilbake, både i Google og Meta.
+ - Neste kanal. Først når den første er lønnsom og du vet hva en kunde kan koste. Kanalene forsterker hverandre: Meta skaper søk som Google fanger opp.
+## Feilene vi oftest rydder opp i
+ - Alle kanaler samtidig. Budsjettet spres så tynt at ingen kampanje får nok konverteringer til at plattformen lærer.
+ - Måling på klikk og visninger. Google og Meta optimaliserer mot det du ber om. Ber du om klikk, får du klikk fra folk som ikke kjøper.
+ - Boost-knappen som hele Meta-strategien. Den er grei for å spre et innlegg, men gir lite kontroll over målgruppe, plassering og testing. Forskjellen forklart.
+ - Ny nettside før sporing og annonser. Uten trafikk og måling vet du ikke hva siden skal løse.
+Liten bedrift? Her er hva du bør gjøre selv, kjøpe og droppe. Tjenestebedrift? Kanalvalget bransje for bransje.
+## Spørsmål og svar.
+### Hva er digital markedsføring?
+Markedsføring i digitale kanaler der du kan måle hva hver krone gir: Google-søk og Shopping, Facebook og Instagram, Snapchat, YouTube, LinkedIn, e-post og din egen nettside. Kanalene gjør én av to jobber: de fanger etterspørsel som finnes (søk), eller de skaper etterspørsel hos folk som ikke leter ennå (sosiale medier og video).
+### Hva koster digital markedsføring for en liten bedrift i Norge?
+Typisk 10 000–50 000 kr i måneden, ifølge Byråmatch (oktober 2026). Bruker du 10 000 kr på annonser og lar et byrå drive Google-kontoen, blir det 13 000–18 000 kr i måneden, pluss oppstart. Driver du kontoen selv, betaler du bare annonsene og bruker 2–3 timer i uka.
+### Hva koster et digitalt markedsføringsbyrå i Oslo?
+Byråmatch oppgir 3 000–8 000 kr i måneden for Google Ads-drift, 8 000–25 000 kr for SEO og 8 000–20 000 kr for sosiale medier i Norge (oktober 2026). De skriver også at byråer i Oslo og Bergen typisk er 20–30 % dyrere enn byråer i Trondheim og Stavanger. Annonsebudsjettet kommer i tillegg.
+### Hva koster Arcads?
+Vi tar 5–10 % av verdien annonsene skaper for deg, ikke en fast månedspris. Tjener du ikke mer, betaler du oss ingenting. Vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Er budsjettet ditt mindre, bør du starte selv eller velge et byrå med lav fastpris.
+### Hvor mange henvendelser gir 10 000 kr i annonser?
+Rundt 19, hvis en henvendelse koster det samme som i kontoene våre. I fem norske kontoer vi drifter kostet en henvendelse fra Google-søk 534 kr i snitt fra september til november 2026. Forskjellen mellom bransjene er stor. I den billigste kontoen kostet en henvendelse 242 kr.
+### Hvilken digital markedsføring bør en bedrift starte med?
+Sjekk først søkevolumet. Søker folk etter det du selger, start med Google Søk. Må produktet vises før noen vil ha det, start med Meta (Facebook og Instagram). Uansett kanal: sett opp sporing av salg og henvendelser før du bruker penger, og ta én kanal til lønnsomhet før du legger til neste.
+### Hvordan blir bedriften min synlig på nett?
+Raskest er Google Ads på «tjeneste + by». Gratis, men saktere: en komplett Google Business Profile med anmeldelser, én side per tjeneste på nettsiden, og innhold på sosiale medier som viser arbeidet ditt. Sjekk søkevolumet i Søkeordplanleggeren først, så du vet om folk faktisk leter etter det du selger.
+### Hva er forskjellen på SEO og betalt annonsering?
+SEO bygger gratis synlighet i søkeresultatene over måneder og år, men Google garanterer deg ingenting. Betalt annonsering kjøper synlighet i dag og kan skrus opp og ned. De fleste bedrifter bør ha begge på sikt: annonser for kunder nå, SEO for å gjøre dem billigere over tid.
+### Kan jeg drive digital markedsføring selv?
+Ja. Google Ads og Meta Ads Manager er åpne for alle. Det som krever tid, er den ukentlige driften: søketermer, negative søkeord, budsjett og nye annonser. Har du ikke 2–3 timer i uka, kjøp driften, men sørg for at du alltid eier annonsekontoene selv.
  Noen av dem vi jobber med
  Før / etter
 ## Før og etter Arcads.
