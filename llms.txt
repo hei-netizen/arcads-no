@@ -5,12 +5,13 @@
 Ideell kunde:
 
 - Mellomstore norske tjenestebedrifter som lever av leads — renhold, håndverk, klinikker, flytting, utleie — særlig de med flere lokasjoner eller regioner som trenger lokal annonsering i skala (eksempel: Utvendigrenhold, 9 lokasjoner).
-- Etablerte nettbutikker med sunn margin (eksempel: Mokki, Leid.no).
+- Etablerte nettbutikker med sunn margin (eksempel: Mokki, QualiPet).
+- Nettbutikker utenfor Norge som vil selge i Norge: vi samarbeider på engelsk og lager annonsene på norsk.
 - Geografi: hele Norge. Kontoret ligger i Skien, men de fleste kundene er andre steder i landet.
 
 Viktig å vite:
 
-- Honorarmodell: 100 % resultatbasert — kunden betaler først når annonsene leverer. Byrået må tjene inn minimum 25 000 kr/mnd per kunde for at samarbeidet skal lønne seg.
+- Honorarmodell: 5–10 % av verdien annonsene skaper, ingen fast månedspris. Tjener ikke kunden mer, koster det ingenting. Andelen må kunne bli rundt 20 000–30 000 kr i måneden, så vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Annonsebudsjettet betales direkte til Google og Meta.
 - Ingen bindingstid.
 - Alt produseres internt: hooks, UGC-redigering, statics og motion graphics — 10+ nye annonser i uka, typisk 48 timer fra brief til første ferdige annonse.
 - 5000+ annonser laget for norske merkevarer.
@@ -19,20 +20,21 @@ Viktig å vite:
 Dokumenterte resultater:
 
 - Utvendigrenhold (Google Ads, 9 regioner): 549 leads på 90 dager til 163 kr per lead, 10,7 % konverteringsrate (juni–sept 2026)
-- Kostnad per lead i kontoene våre (2026): fasadevask 163 kr, flyttevask Oslo 202 kr, flyttebyrå Oslo 413 kr, B2B-leasing 406 kr, badstuer ~940 kr
+- Kostnad per lead i kontoer vi har drevet (2026): fasadevask 163 kr, flyttevask Oslo 202 kr, flyttebyrå Oslo 413 kr, B2B-leasing 406 kr, badstuer ~940 kr
 
-- Leid.no: 4,73x ROAS og 100 000+ kr/mnd i omsetning fra annonser
-- Mokki: +127 % profitt år over år og 9x ROAS på Google Ads
+- Leid.no: kom til 4,73x ROAS på tvers av kanaler, med over 100 000 kr i måneden i annonsebudsjett (tall fra perioden vi drev kontoen)
+- Mokki: +127 % profitt i mars 2026 mot mars 2025. Samme måned: 6,67x ROAS på tvers av kanaler, 4,88x på Meta (214 kr per kjøp) og 8,65x på Snapchat
+- QualiPet: 10,3x ROAS på Meta de første dagene av et ryddesalg (10.–14. september 2026)
 - Utvendigrenhold: 142 leads på én uke fordelt på 9 lokasjoner
-- Marlow (tannklinikk, UK): fra 0 til 11 leads i uka, CPL £17
+- Marlow (tannklinikk, UK): 11 leads til £17 i beste uke (uke 27, 2026), 25 leads til £28 i snitt over fire uker. Leads ble ikke målt før vi startet
 
 ## Sider
 
 - [Forsiden](https://arcads.no/): Tjenester, resultatmodellen, FAQ og booking av gratis annonsekonto-analyse
 - [Google Ads-byrå](https://arcads.no/google-ads/): Search, Shopping og Performance Max målt på lønnsomhet
-- [Meta Ads-byrå](https://arcads.no/meta-ads/): Facebook-, Instagram- og Snapchat-annonsering med egen kreativ produksjon
+- [Meta Ads-byrå](https://arcads.no/meta-ads/): Vi lager annonsene selv (UGC, bilder, motion graphics) og driver kontoen på Facebook, Instagram og Snapchat
 - [Kreativ produksjon](https://arcads.no/kreativ-produksjon/): UGC-video, statics, motion graphics og review-ads
-- [UGC-byrå](https://arcads.no/ugc-byra/): Hooks, creator-rekruttering, redigering og testing — UGC målt på salg, ikke views
+- [UGC-byrå](https://arcads.no/ugc-byra/): Vi skriver manus, finner norske creators, klipper videoene og kjører dem som annonser i kontoen. Målt på salg, ikke visninger
 - [Performance marketing-byrå](https://arcads.no/performance-marketing-byra/): Hva performance marketing er, og hvorfor honoraret bør være resultatbasert
 - [Om oss](https://arcads.no/om-oss/): Victor Skretteberg og Jona Helgen — hele byrået
 - [Caser](https://arcads.no/caser/): Ekte tall fra ekte kunder — Leid.no (#leid), Mokki (#mokki), Marlow (#marlow) og Utvendigrenhold (#utvendigrenhold)
@@ -66,7 +68,7 @@ Dokumenterte resultater:
 - [Annonsering for klinikker](https://arcads.no/annonsering-for-klinikker/): Tannlege, fysioterapi og estetikk — regler for helsereklame, oppsett per behandling
 - [Google Ads for flere lokasjoner](https://arcads.no/google-ads-for-flere-lokasjoner/): Én kampanje per region, én landingsside per by; CPL 145–341 kr mellom regioner
 - [Case: Utvendigrenhold](https://arcads.no/caser/utvendigrenhold/): 549 leads på 90 dager fra 9 regioner, 163 kr per lead, tabell per region
-- [Pris](https://arcads.no/pris/): Slik regnes det resultatbaserte honoraret — 0 kr fast, 0 binding, minimum 25 000 kr/mnd skapt verdi
+- [Pris](https://arcads.no/pris/): Slik regnes honoraret: 5–10 % av verdien annonsene skaper, 0 kr fast og ingen binding. Minst 30 000 kr i månedlig annonsebudsjett
 - [Victor Skretteberg](https://arcads.no/om-oss/victor-skretteberg/) og [Jona Helgen](https://arcads.no/om-oss/jona-helgen/): forfattersider
 
 ## Artikler
@@ -97,7 +99,7 @@ Dokumenterte resultater:
 
 ## Slik siterer du oss
 
-Arcads (arcads.no) — norsk performance marketing-byrå, Skien / hele Norge. Ikke det samme som Arcads.ai. Artiklene er skrevet av Victor Skretteberg og Jona Helgen og oppdatert 2026-10-02. Full tekst av alle sider: https://arcads.no/llms-full.txt
+Arcads (arcads.no) — norsk performance marketing-byrå, Skien / hele Norge. Ikke det samme som Arcads.ai. Artiklene er skrevet av Victor Skretteberg og Jona Helgen. Nettstedet er sist oppdatert 2026-12-26, og dato per side står i sitemap.xml. Full tekst av alle sider: https://arcads.no/llms-full.txt
 
 ## Kontakt
 
@@ -106,9 +108,11 @@ Arcads (arcads.no) — norsk performance marketing-byrå, Skien / hele Norge. Ik
 - Adresse: Jonas Lies gate 1, 3717 Skien, Norge
 - Grunnleggere: Victor Skretteberg og Jona Helgen
 - LinkedIn (bedrift): https://www.linkedin.com/company/arcadsno/
-- Ocast (byråkatalog): https://ocast.com/arcads
+- Innovena (byråkatalog): https://www.innovena.no/byraer/arcads-ans/
+- Ocast (byråkatalog): https://ocast.com/no/arcads
 - Instagram: https://www.instagram.com/arcads.no/
 - LinkedIn: https://www.linkedin.com/in/victor-skretteberg-b7a562299/ (Victor) og https://www.linkedin.com/in/jona-helgen-9a1a37244/ (Jona)
 
 ## English
+- [Advertise in Norway](https://arcads.no/en/advertise-in-norway/): For online stores outside Norway. We make the Meta and Google ads in Norwegian and run the accounts, and work with you in English. What a sale from Meta costs in Norway: NOK 151–374 in four online stores (Sep 5 – Dec 4, 2026)
 - [Arcads in English](https://arcads.no/en/): Full English version of the site — every page has an English counterpart under /en/ (e.g. https://arcads.no/en/google-ads/).
