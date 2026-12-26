@@ -486,9 +486,7 @@ fbq('track','PageView');
     <div class="row">
       <img src="/logos/utvendigrenhold.png" alt="Utvendigrenhold" loading="lazy">
       <img src="/logos/mokki.png" alt="Mokki" loading="lazy">
-      <img src="/logos/veldigrent.png" alt="Veldigrent.no" loading="lazy">
       <img src="/logos/leid.svg" alt="Leid.no" loading="lazy">
-      <img src="/logos/raskflytting.png" alt="Rask Flytting" loading="lazy">
       <img src="/logos/badstugutta.png" alt="Badstugutta" loading="lazy">
       <img src="/logos/frifor.png" alt="Frifor.app" loading="lazy">
     </div>
@@ -647,14 +645,6 @@ fbq('track','PageView');
         <div class="desc">Kontoen hadde aldri m&aring;lt ett lead. Vi bygde alt fra bunnen.</div>
         <div class="tag">Marlow &middot; Tannklinikk (UK)</div>
       </div>
-      <div class="casecard reveal" data-case="veldigrent">
-        <img class="clogo" src="/logos/veldigrent.png" alt="Veldigrent">
-        <div class="metric">181 <span class="u">kr</span></div>
-        <div class="ms">per lead &middot; m&aring;l var 300</div>
-        <div class="ch">Flyttevask i Oslo, uke etter uke</div>
-        <div class="desc">Google S&oslash;k med egne sider per tjeneste.</div>
-        <div class="tag">Veldigrent &middot; Renhold</div>
-      </div>
     </div>
     <div class="gallery reveal" id="gallery">
       <figure><img src="/img/caser/ur-1.webp" alt="Annonse for Utvendigrenhold" loading="lazy"><figcaption>Utvendigrenhold</figcaption></figure>
@@ -685,11 +675,6 @@ fbq('track','PageView');
         <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
         <p>&ldquo;Wow, selv statics som fungerer så bra! Super jobb dere, fantastisk.&rdquo;</p>
         <div class="rev-by"><b>Mattis Ohana Goksøyr</b><span>CMO, Mokki</span></div>
-      </div>
-      <div class="rev-card reveal" data-rev="nathaniel">
-        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-        <p>&ldquo;Vi har samarbeidet med Arcads på flere konsepter over tid &mdash; og samarbeider fremdeles. Kreative, profesjonelle og raske med tilbakemeldinger, og resultatene har hatt stor verdi. En partner vi stoler på.&rdquo;</p>
-        <div class="rev-by"><b>Nathaniel Ayeh</b><span>Veldigrent.no &amp; Raskflytting.no</span></div>
       </div>
       <div class="rev-card reveal" data-rev="thommy">
         <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
@@ -893,9 +878,9 @@ var MODE_TEXT={
     ftTxt:'du betaler først når henvendelsene kommer',
     ppH:'Få en gratis lead-analyse av bedriften din', ppB:'0 kr før leadsene kommer',
     cta:'Få min gratis lead-analyse', ctaShort:'Få gratis lead-analyse',
-    cases:['ur','badstugutta','marlow','veldigrent'],
+    cases:['ur','badstugutta','marlow','leid'],
     gallery:[['/img/caser/ur-1.webp','Utvendigrenhold'],['/img/caser/marlow-1.jpg','Marlow'],['/img/caser/ur-2.jpg','Utvendigrenhold']],
-    revs:['elliot','nathaniel','jonathan','erle'],
+    revs:['elliot','thommy','jonathan','erle'],
     goals:[['henvendelser','Henvendelser / tilbud'],['bookinger','Bookinger'],['telefoner','Telefoner'],['usikker','Usikker']]
   },
   shop:{
@@ -937,12 +922,12 @@ var MODE_TEXT={
     cta:'Få min gratis nettbutikk-analyse', ctaShort:'Få gratis nettbutikk-analyse',
     cases:['leid','mokki','ur','badstugutta'],
     gallery:[['/img/caser/mokki-1.jpg','Mokki'],['/img/caser/mokki-2.jpg','Mokki'],['/img/caser/mokki-3.jpg','Mokki']],
-    revs:['mattis','thommy','elliot','nathaniel'],
+    revs:['mattis','thommy','elliot','jonathan'],
     goals:[['salg','Mer salg'],['nykunder','Nye kunder'],['roas','Bedre ROAS'],['usikker','Usikker']]
   }
 };
 /* nøytral standard = det som ligger i HTML-en; fanges ved lasting */
-var NEUTRAL={cases:['ur','leid','badstugutta','mokki'],revs:['elliot','mattis','nathaniel','jonathan'],cta:'Få min gratis analyse',ctaShort:'Få gratis analyse',
+var NEUTRAL={cases:['ur','leid','badstugutta','mokki'],revs:['elliot','mattis','thommy','jonathan'],cta:'Få min gratis analyse',ctaShort:'Få gratis analyse',
   goals:[['henvendelser','Henvendelser / tilbud'],['bookinger','Bookinger'],['salg','Salg i nettbutikken'],['usikker','Usikker']]};
 (function(){var m=MODE_TEXT.lead;for(var k in m){if(k==='cases'||k==='revs'||k==='cta'||k==='ctaShort'||k==='goals'||k==='gallery')continue;var el=document.getElementById(k);if(el)NEUTRAL[k]=el.innerHTML;}
   var g=document.getElementById('gallery');if(g){NEUTRAL.gallery=[];g.querySelectorAll('figure').forEach(function(f){NEUTRAL.gallery.push([f.querySelector('img').getAttribute('src'),f.querySelector('figcaption').textContent]);});}
