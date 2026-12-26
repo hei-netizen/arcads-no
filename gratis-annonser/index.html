@@ -272,7 +272,7 @@ section[id]{scroll-margin-top:-24px}
  .res details p,.res summary{font-size:14px}.vid .list{margin-top:22px}.ex.three{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px -18px 0;padding:0 18px 6px;scroll-padding:18px;max-width:none}.ex.three figure{flex:0 0 74%;scroll-snap-align:start}.lps{gap:10px}}
 @media(max-width:350px){.res{grid-template-columns:minmax(0,1fr)}}
 .hvf{max-width:680px;margin:0 auto;text-align:center}.hvf .fjes{display:flex;justify-content:center;margin-bottom:20px}.hvf .fjes img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid #fff;background:#fff}.hvf .fjes img+img{margin-left:-16px}.hvf p{font-size:18px;line-height:1.6;margin:16px auto 0;max-width:54ch;text-wrap:pretty}.hvf .sign{font-weight:600}@media(max-width:640px){.hvf p{font-size:17px}}
-.lav,.lavt .ikkelav{display:none}.lavt .lav{display:inline}.lavt .row:has(.ikkelav){grid-template-columns:1fr}.rett{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:4px 0;text-decoration:underline;cursor:pointer;overflow-wrap:anywhere}
+.lav,.lavt .ikkelav{display:none}.lavt .dq{margin-bottom:18px}.lavt .lav{display:inline}.lavt .row:has(.ikkelav){grid-template-columns:1fr}.rett{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:4px 0;text-decoration:underline;cursor:pointer;overflow-wrap:anywhere}
 </style>
 <script>
 var LOKAL=!/^(www\.)?arcads\.no$/.test(location.hostname); /* sender og sporer KUN på arcads.no */
@@ -347,7 +347,7 @@ var CHECK={
  email:function(){return /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(v('email'))?'':'Sjekk e-postadressen';}};
 function lav(){return f.budget.value==='under-20k';}
 function felt(){return lav()?['website','budget','name','email']:F;}
-function budgetUI(track){var low=lav();dq.hidden=!low;f.classList.toggle('lavt',low);document.getElementById('sendT').textContent=low?'Send til Victor':'Lag annonsene mine';if(low&&track)ga('lead_disqualified',{reason:'budget-under-20k'});}
+function budgetUI(track){var low=lav();dq.hidden=!low;f.classList.toggle('lavt',low);document.querySelector('.next').style.display=low?'none':'';document.getElementById('sendT').textContent=low?'Send til Victor':'Lag annonsene mine';if(low&&track)ga('lead_disqualified',{reason:'budget-under-20k'});}
 /* husk det som er skrevet */
 try{var o=JSON.parse(ss(KEY)||'{}');F.forEach(function(n){if(o[n]&&!f[n].value)f[n].value=o[n];});}catch(e){}
 budgetUI();
@@ -368,7 +368,7 @@ f.addEventListener('submit',function(e){
  if(low){
   var u={subject:'Under 20k · Arcads gratis annonser',lead_source:'arcads-under-20k',name:v('name'),company_name:d,website:d,comment:'[Under 20 000 kr i måneden. Er ikke lovet annonser.]',
    service:'',area:'',usp:'',phone:'',email:v('email'),industry:'',budget:b,goal:'',qualified:'nei',page_url:location.href,user_agent:navigator.userAgent};
-  save();ss('arcads_lead_done','1');document.getElementById('bookText').textContent='Victor ser på det du sendte, og svarer på e-post hvis vi kan hjelpe.';document.getElementById('my-cal-inline-30min').hidden=true;document.querySelector('.next').style.display='none';
+  save();ss('arcads_lead_done','1');document.getElementById('bookText').textContent='Victor ser på det du sendte, og svarer på e-post hvis vi kan hjelpe.';document.getElementById('my-cal-inline-30min').hidden=true;
   if(LOKAL)console.log('LOKAL, ikke sendt',JSON.stringify(u));else{send(u);ga('lead_under_20k');}
   done(first,true);return;}
  var p={subject:'Nytt lead · Arcads gratis annonser (leadmagnet)',lead_source:SRC,name:v('name'),company_name:d,website:d,
