@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Utebadstue til hytta | Badstugutta</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="description" content="Få tilbud på utebadstue til hytta, levert i hele Norge med fri frakt.">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* ===== Badstugutta palette (navy #0A395E + hvit, varm tre-aksent fra foto) ===== */
+  --cream:#F6F4F0; --sand:#FBFAF7; --white:#fff;
+  --ink:#12293D; --ink2:#1C3A55; --muted:#55677A; --line:#E5E1D8;
+  --clay:#0A395E; --clay-deep:#072A47; --clay-soft:#0A395E; --clay-tint:#EDF3F8;
+  --gold-acc:#B98A55; --gold-deep:#8F6531;
+  --black:#072A47; --red:#C0584A; --gold:#C8A35B;
+  --mont:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --r:18px; --rs:14px; --pill:999px;
+  --sh:0 24px 54px -32px rgba(7,42,71,.42);
+  --sh-sm:0 14px 30px -22px rgba(7,42,71,.32);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{font-family:var(--mont);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--mont);font-weight:800;line-height:1.08;letter-spacing:-0.01em;overflow-wrap:break-word}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.section{padding:64px 0}
+@media(max-width:760px){.section{padding:44px 0}}
+.eyebrow{display:inline-block;font-size:0.74rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-deep)}
+.eyebrow.muted{color:var(--muted)}
+.h-xl{font-size:clamp(1.95rem,4.4vw,3.0rem)}
+.h-lg{font-size:clamp(1.6rem,3.1vw,2.3rem)}
+.lede{font-size:0.99rem;color:var(--muted);max-width:56ch}
+.center{text-align:center}
+
+/* ---- buttons (Frøyd pill: navy, hvit bold + sirkulær pil, subtekst) ---- */
+.cta{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:var(--clay);color:#fff;border:0;cursor:pointer;border-radius:var(--pill);padding:16px 40px;line-height:1.15;transition:.2s;box-shadow:0 16px 30px -18px rgba(7,42,71,.5)}
+.cta:hover{background:var(--clay-deep);transform:translateY(-2px)}
+.cta .t{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.cta .t .arw{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.22);display:inline-flex;align-items:center;justify-content:center}
+.cta .t .arw svg{width:13px;height:13px}
+.cta .sub{font-size:0.74rem;font-weight:500;opacity:.85}
+.cta.lg{padding:18px 48px}
+.cta.lg .t{font-size:1.14rem}
+.btn-soft{display:inline-flex;align-items:center;gap:9px;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:var(--pill);padding:13px 24px;font-weight:600;font-size:0.9rem;cursor:pointer;transition:.2s}
+.btn-soft:hover{border-color:var(--clay);color:var(--clay-deep)}
+.btn-soft svg{width:16px;height:16px}
+
+/* ---- top bar (wordmark + rating) ---- */
+.topbar{background:var(--cream);text-align:center;padding:14px 16px 10px}
+.topbar .wordmark{display:inline-block;font-size:1.5rem;letter-spacing:.06em;color:var(--clay);line-height:1;margin-bottom:9px}
+.topbar .wordmark b{font-weight:800}
+.topbar .wordmark span{font-weight:300}
+.topbar .rate{display:flex;align-items:center;justify-content:center;gap:7px;font-size:0.92rem;font-weight:600;color:var(--ink)}
+.topbar .stars{color:var(--gold);letter-spacing:1px;font-size:0.98rem}
+.topbar .rate small{color:var(--muted);font-weight:500}
+/* ---- campaign strip ---- */
+.strip{background:var(--black);color:#fff;text-align:center;padding:13px 16px;font-size:1.02rem;font-weight:700;letter-spacing:.02em}
+@media(max-width:600px){.strip{font-size:0.9rem}}
+/* ---- hero ---- */
+.hero{position:relative;padding:34px 0 56px;background:url('img/lofoten.jpg') center 28%/cover no-repeat}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,42,71,.95) 0%,rgba(7,42,71,.90) 34%,rgba(7,42,71,.66) 60%,rgba(7,42,71,.36) 82%,rgba(7,42,71,.20) 100%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;text-shadow:0 2px 16px rgba(7,42,71,.5)}
+.hero .chk{background:var(--gold-acc)}
+.hero .offer-note{color:#fff;text-shadow:0 1px 8px rgba(7,42,71,.5)}
+.hero .offer-note span{color:rgba(255,255,255,.85)}
+.hero-grid{display:grid;grid-template-columns:1.04fr 0.96fr;gap:40px;align-items:start}
+.hero h1{margin:4px 0 18px}
+.hero .blist{list-style:none;display:grid;gap:11px;margin:0 0 22px}
+.hero .blist li{display:flex;align-items:center;gap:11px;font-size:0.98rem;font-weight:600;color:#fff;text-shadow:0 1px 10px rgba(7,42,71,.6)}
+.chk{width:22px;height:22px;border-radius:50%;background:var(--clay-soft);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.chk svg{width:12px;height:12px;stroke:#fff}
+.hero p.body{font-size:0.96rem;color:var(--muted);max-width:52ch;margin-bottom:24px}
+
+
+.offer{display:flex;align-items:stretch;gap:12px;max-width:440px}
+.offer .tile{position:relative;flex:1;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 12px 13px;text-align:center;box-shadow:var(--sh-sm)}
+.offer .tile img{height:104px;width:100%;object-fit:contain;margin:0 auto 9px}
+.offer .tile b{display:block;font-size:0.9rem;font-weight:700;line-height:1.25}
+.offer .tile .pr{display:block;font-size:0.8rem;color:var(--muted);margin-top:2px}
+.offer .tile .pr s{opacity:.75}
+.offer .tile .pr .zero{color:var(--clay);font-weight:800;font-size:0.92rem}
+.offer .plus{align-self:center;width:34px;height:34px;border-radius:50%;background:var(--clay);color:#fff;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:var(--sh-sm)}
+.offer .freebadge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--clay);color:#fff;font-size:0.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:var(--pill);padding:4px 12px;white-space:nowrap}
+.offer-note{font-size:0.84rem;font-weight:600;color:var(--gold-deep);margin-top:12px}
+.offer-note span{color:var(--muted);font-weight:500}
+.trustline{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:0.82rem;font-weight:600;color:var(--ink2);margin-top:16px}
+.trustline span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.trustline .st{color:var(--gold)}
+@media(max-width:480px){.offer{gap:9px}.offer .tile img{height:84px}.offer .plus{width:28px;height:28px;font-size:1.05rem}}
+
+/* ---- Mattis-kort ---- */
+.personcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:38px 30px 32px;text-align:center;box-shadow:var(--sh)}
+.s-media .personcard img,.personcard img{width:210px;height:210px;min-height:0;max-height:none;border-radius:50%;object-fit:cover;margin:0 auto 18px;box-shadow:none}
+.personcard b{display:block;font-size:1.3rem;font-weight:800;letter-spacing:-0.01em}
+.personcard .role{display:block;font-size:0.88rem;font-weight:600;color:var(--gold-deep);margin-top:3px}
+.personcard p{font-size:0.95rem;color:var(--muted);margin-top:14px;max-width:34ch;margin-left:auto;margin-right:auto}
+@media(max-width:480px){.s-media .personcard img,.personcard img{width:170px;height:170px}}
+
+/* hero form card */
+.formcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px;box-shadow:var(--sh)}
+.formcard .fhead b{display:block;font-size:1.14rem;font-weight:800;letter-spacing:-0.01em}
+.formcard .fhead span{display:block;font-size:0.82rem;color:var(--muted);margin:5px 0 12px}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:0.78rem;font-weight:700;margin-bottom:4px}
+.field label .req{color:var(--clay)}
+.field .inp{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--sand);overflow:hidden}
+.field .inp:focus-within{border-color:var(--clay);background:#fff}
+.field .flag{padding:0 10px;font-size:1.05rem;border-right:1px solid var(--line);align-self:stretch;display:flex;align-items:center}
+.field input{flex:1;width:100%;padding:10px 13px;border:0;background:transparent;font-family:var(--mont);font-size:0.94rem;color:var(--ink)}
+.field input:focus{outline:none}
+.field textarea{flex:1;width:100%;padding:9px 13px;border:0;background:transparent;font-family:var(--mont);font-size:0.94rem;color:var(--ink);resize:vertical;min-height:46px;line-height:1.45}
+.field textarea:focus{outline:none}
+.formcard .cta{width:100%;margin-top:4px;padding:13px 32px}
+.fmsg{display:none;background:var(--clay-tint);border:1px solid var(--clay-soft);color:var(--clay-deep);padding:13px 15px;border-radius:12px;font-size:0.9rem;margin-bottom:14px;font-weight:600}
+.fmsg a{text-decoration:underline;font-weight:700}
+.formcard .fine{display:flex;flex-direction:column;gap:3px;font-size:0.74rem;color:var(--muted);margin-top:10px;text-align:center}
+.formcard .fine b{color:var(--ink2);font-weight:700}
+/* ---- intensjons-wizard (fra variant B): kvalifisering + validering ---- */
+.qual{margin-bottom:12px}
+.qual .q{font-size:0.8rem;font-weight:700;margin-bottom:6px}
+.qual .opts{display:flex;flex-wrap:wrap;gap:7px}
+.qual .opt{border:1.5px solid var(--line);background:var(--sand);border-radius:var(--pill);padding:8px 14px;font-size:0.85rem;font-weight:600;cursor:pointer;transition:.15s;font-family:var(--mont);color:var(--ink)}
+.qual .opt:hover{border-color:var(--clay)}
+.qual .opt.on{background:var(--clay);border-color:var(--clay);color:#fff}
+.ferr{display:none;font-size:0.78rem;font-weight:600;color:var(--red);margin:2px 0 8px}
+.inp.bad{border-color:var(--red)}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+/* ---- wizard: ett spørsmål om gangen ---- */
+.wstep{display:none}
+.wstep.on{display:block;animation:wfade .25s ease}
+@keyframes wfade{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.wprog{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.wprog .wtxt{font-size:0.72rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.wprog .bar{flex:1;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.wprog .bar i{display:block;height:100%;background:var(--clay);transition:.3s}
+.wback{display:block;margin:10px auto 0;background:none;border:0;font-family:var(--mont);font-size:0.76rem;font-weight:600;color:var(--muted);cursor:pointer;text-decoration:underline}
+.qsum{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.qsum b{background:var(--clay-tint);color:var(--clay-deep);font-size:0.72rem;font-weight:700;border-radius:var(--pill);padding:4px 10px}
+@media(max-width:480px){.field input,.field select,.field textarea{font-size:16px}}
+@media(max-width:900px){
+  .hero{padding:26px 0 46px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-copy{order:1}.hero-form{order:2}
+}
+@media(max-width:480px){
+  .h-xl{font-size:1.75rem}
+  .strip{font-size:0.82rem}
+  .pricebar .now{font-size:1.28rem}
+}
+
+/* ---- split (image + text) ---- */
+.split{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:center}
+.split.rev .s-media{order:2}
+@media(max-width:880px){.split{grid-template-columns:1fr;gap:30px}.split.rev .s-media{order:0}}
+.s-media{position:relative}
+.s-media img{width:100%;height:100%;min-height:340px;max-height:460px;object-fit:cover;border-radius:var(--r);box-shadow:var(--sh)}
+/* carousel */
+.caro{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.caro .track{display:flex;transition:transform .5s cubic-bezier(.4,.1,.2,1)}
+.caro .track img{min-width:100%;height:430px;object-fit:cover;border-radius:0}
+.caro .ar{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-sm);z-index:2}
+.caro .ar.l{left:14px}.caro .ar.r{right:14px}
+.caro .ar svg{width:16px;height:16px;stroke:var(--ink)}
+.caro .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:7px;z-index:2}
+.caro .dots b{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);transition:.2s}
+.caro .dots b.on{background:#fff;width:20px;border-radius:5px}
+.feat{list-style:none;display:grid;gap:22px}
+.feat li{display:flex;gap:14px;align-items:flex-start}
+.feat .chk{margin-top:2px}
+.feat h4{font-size:1.12rem;font-weight:700;margin-bottom:3px}
+.feat p{font-size:0.93rem;color:var(--muted)}
+
+/* ---- pain points (rød X) ---- */
+.pain{display:grid;gap:14px;max-width:680px;margin:40px auto 0}
+.pain .row{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--line);border-radius:var(--rs);padding:16px 20px;font-weight:600;font-size:1.02rem;box-shadow:var(--sh-sm)}
+.pain .x{color:var(--red);font-size:1.2rem;font-weight:800;flex:none}
+
+/* ---- dark CTA band ---- */
+.darkband{background:var(--clay);color:#fff;border-radius:var(--r);padding:48px 40px;text-align:center;box-shadow:var(--sh)}
+.darkband .eyebrow{color:var(--gold-acc)}
+.darkband h2{color:#fff;max-width:24ch;margin:14px auto 12px}
+.darkband p{color:rgba(255,255,255,.82);max-width:52ch;margin:0 auto;font-size:1.04rem}
+.darkband .codebox{margin-top:22px;display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;background:rgba(185,138,85,.16);border:1px dashed var(--gold-acc);border-radius:13px;padding:11px 20px}
+.darkband .codebox b{font-size:1.06rem;letter-spacing:.04em;color:#fff}
+.darkband .codebox .hl{color:var(--gold-acc);font-weight:700}
+.darkband .cta{margin-top:26px;background:#fff;color:var(--clay)}
+.darkband .cta:hover{background:var(--clay-tint)}
+.darkband .cta .arw{background:rgba(10,57,94,.14)}
+.darkband .cta .arw svg{stroke:var(--clay)}
+.darkband .micro{font-size:0.8rem;color:rgba(255,255,255,.55);margin-top:14px}
+@media(max-width:620px){.darkband{padding:42px 24px}}
+
+/* ---- included card ---- */
+.inc-card{background:var(--white);border:1px solid var(--line);border-radius:24px;display:grid;grid-template-columns:1.1fr 1fr;gap:0;overflow:hidden;box-shadow:var(--sh)}
+.inc-card .body{padding:42px 40px}
+.inc-card .pic img{width:100%;height:100%;min-height:440px;object-fit:cover}
+.inc-list{list-style:none;display:grid;gap:14px;margin:22px 0 26px}
+.inc-list li{display:flex;gap:13px;align-items:flex-start;font-size:1rem}
+.inc-list .chk{margin-top:1px}
+.pricebar{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;background:var(--sand);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.pricebar .ord{font-size:0.94rem;color:var(--muted)}
+.pricebar .ord s{opacity:.7}
+.pricebar .now{font-size:1.55rem;font-weight:800;color:var(--clay);letter-spacing:-0.02em}
+.pricebar .now small{font-size:0.86rem;font-weight:600;color:var(--muted);letter-spacing:0}
+@media(max-width:880px){.inc-card{grid-template-columns:1fr}.inc-card .pic{order:-1}.inc-card .pic img{min-height:280px}.inc-card .body{padding:34px 26px}}
+
+/* ---- reviews ---- */
+.rev-head{display:flex;align-items:center;gap:30px;flex-wrap:wrap;justify-content:center;text-align:center;flex-direction:column}
+.rev-score{display:inline-flex;align-items:center;gap:12px;background:var(--white);border:1px solid var(--line);border-radius:var(--pill);padding:10px 20px;box-shadow:var(--sh-sm)}
+.rev-score .n{font-size:1.5rem;font-weight:800;letter-spacing:-0.02em}
+.rev-score .stars{color:var(--gold);letter-spacing:1.5px}
+.rev-score small{color:var(--muted);font-weight:500}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+@media(max-width:880px){.rev-grid{grid-template-columns:1fr}}
+.rev-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;box-shadow:var(--sh-sm)}
+.rev-card .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.rev-card .stars{color:var(--gold);letter-spacing:1.5px;font-size:0.96rem}
+.rev-card .g{font-size:0.72rem;font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.rev-card .g i{font-style:normal;font-weight:800}
+.rev-card .g .b{color:#4285F4}.rev-card .g .r{color:#EA4335}.rev-card .g .y{color:#FBBC05}.rev-card .g .g2{color:#34A853}
+.rev-card p{font-size:0.97rem;color:var(--ink2);line-height:1.55}
+.rev-by{margin-top:16px;border-top:1px solid var(--line);padding-top:13px}
+.rev-by b{font-weight:700;font-size:0.95rem;display:block}
+.rev-by span{font-size:0.74rem;color:var(--muted)}
+
+/* ---- faq ---- */
+.faq{display:grid;gap:11px;max-width:840px;margin:42px auto 0}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:var(--rs);padding:4px 22px;transition:.2s}
+.faq details[open]{box-shadow:var(--sh-sm)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;font-size:1.06rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{width:28px;height:28px;border-radius:50%;background:var(--clay-tint);color:var(--clay-deep);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex:none;transition:.3s}
+.faq details[open] summary .pm{transform:rotate(45deg);background:var(--clay);color:#fff}
+.faq .ans{padding:0 0 20px;color:var(--muted);font-size:0.95rem;max-width:72ch}
+
+/* ---- hele Norge-kort ---- */
+.locard{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:var(--white)}
+.locard .head{background:radial-gradient(120% 120% at 72% 18%,#134A78,#072A47);padding:46px 30px;text-align:center}
+.locard .pin{display:inline-flex;width:64px;height:64px;border-radius:50%;background:rgba(185,138,85,.18);align-items:center;justify-content:center}
+.locard .pin svg{width:30px;height:30px;stroke:var(--gold-acc)}
+.locard .nm{font-weight:800;font-size:1.28rem;color:#fff;margin-top:15px}
+.locard .ad{color:rgba(255,255,255,.78);font-size:0.95rem;margin-top:6px}
+.locard .ad small{display:block;color:rgba(255,255,255,.5);font-size:0.8rem;margin-top:3px}
+.locard .foot{padding:18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+
+/* ---- footer ---- */
+.footer{background:var(--clay);color:rgba(255,255,255,.6);font-size:0.88rem;text-align:center;padding:48px 0 36px}
+.footer img{height:30px;margin:0 auto 14px;display:block}
+.footer .rate{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:600}
+.footer .rate .stars{color:var(--gold);letter-spacing:1.5px}
+.footer .reg{margin-top:16px;font-size:0.8rem;color:rgba(255,255,255,.45);line-height:1.7}
+
+/* ---- modal popup ---- */
+.modal-overlay{position:fixed;inset:0;z-index:200;background:rgba(7,42,71,.55);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:.3s}
+.modal-overlay.show{opacity:1;pointer-events:auto}
+.modal{background:var(--cream);border-radius:24px;max-width:520px;width:100%;overflow:auto;max-height:92vh;box-shadow:0 50px 100px -30px rgba(0,0,0,.55);transform:translateY(20px) scale(.97);transition:.35s cubic-bezier(.2,.7,.2,1)}
+.modal-overlay.show .modal{transform:none}
+.modal .mbody{padding:34px 32px;position:relative}
+.modal .mbody h3{font-size:1.7rem;margin:12px 0 8px}
+.modal .close{position:absolute;top:13px;right:15px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:0.95rem;color:var(--muted);transition:.2s}
+.modal .close:hover{background:var(--clay);color:#fff}
+@media(max-width:620px){.modal .mbody{padding:28px 22px}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:.65s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+/* ===== v2: HERO + SKJEMA fra «modellene først» (overstyrer /c/ sin hero) ===== */
+:root{--dark:#0A395E;--dark-deep:#072A47;--warm:#E9C48A}
+/* ---- top bar (ekte logo + rating) — navy som badstugutta.no ---- */
+.topbar{background:var(--dark);text-align:center;padding:16px 16px 12px}
+.topbar .logo{display:inline-block;height:30px;width:auto;margin:0 auto 9px}
+.topbar .rate{display:flex;align-items:center;justify-content:center;gap:7px;font-size:0.88rem;font-weight:600;color:#fff;flex-wrap:wrap}
+.topbar .stars{color:var(--gold);letter-spacing:1px;font-size:0.96rem}
+.topbar .rate small{color:rgba(255,255,255,.72);font-weight:500;font-size:0.84rem}
+/* ---- campaign strip ---- */
+.strip{background:var(--sand);color:var(--ink);text-align:center;padding:12px 16px;font-size:0.96rem;font-weight:700;letter-spacing:.01em;border-bottom:1px solid var(--line)}
+.strip .hl{color:var(--clay)}
+@media(max-width:600px){.strip{font-size:0.84rem}}
+/* ---- hero ---- */
+.hero{position:relative;padding:34px 0 56px;background:url('img/smokin-hut-0.jpg') center 60%/cover no-repeat;background-color:var(--dark)}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,42,71,.95) 0%,rgba(7,42,71,.88) 36%,rgba(7,42,71,.62) 62%,rgba(7,42,71,.40) 84%,rgba(7,42,71,.30) 100%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;text-shadow:0 2px 16px rgba(7,21,35,.55)}
+.hero .hlede{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:46ch;margin:-6px 0 4px;text-shadow:0 1px 10px rgba(7,21,35,.5)}
+.hero-grid{display:grid;grid-template-columns:1.04fr 0.96fr;grid-template-areas:"head form" "rest form";gap:0 40px;align-items:start}
+.hero-head{grid-area:head}
+.hero-form{grid-area:form}
+.hero-rest{grid-area:rest}
+.hero h1{margin:4px 0 18px}
+.hero .blist{list-style:none;display:grid;gap:11px;margin:22px 0 24px}
+.hero .blist li{display:flex;align-items:center;gap:11px;font-size:0.98rem;font-weight:600;color:#fff;text-shadow:0 1px 10px rgba(7,21,35,.6)}
+.chk{width:22px;height:22px;border-radius:50%;background:var(--clay);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.hero .chk{background:#fff}
+.hero .chk svg{stroke:var(--clay)}
+.chk svg{width:12px;height:12px;stroke:#fff}
+
+
+.offer{display:flex;align-items:stretch;gap:12px;max-width:440px}
+.offer .tile{position:relative;flex:1;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 12px 13px;text-align:center;box-shadow:var(--sh-sm)}
+.offer .tile img{height:104px;width:100%;object-fit:cover;object-position:center 40%;border-radius:10px;margin:0 auto 9px}
+.offer .tile img.contain{object-fit:contain;background:#F1F1F1}
+.offer .tile b{display:block;font-size:0.9rem;font-weight:700;line-height:1.25}
+.offer .tile .pr{display:block;font-size:0.8rem;color:var(--muted);margin-top:2px}
+.offer .plus{align-self:center;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--clay);font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:var(--sh-sm)}
+.offer .freebadge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--clay);color:#fff;font-size:0.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:var(--pill);padding:4px 12px;white-space:nowrap;border:1.5px solid #fff}
+.offer-note{font-size:0.86rem;font-weight:600;color:var(--warm);margin-top:12px;text-shadow:0 1px 8px rgba(7,21,35,.5)}
+.offer-note span{color:rgba(255,255,255,.85);font-weight:500}
+@media(max-width:480px){.offer{gap:9px}.offer .tile img{height:84px}.offer .plus{width:28px;height:28px;font-size:1.05rem}}
+
+/* ---- hero form card ---- */
+.formcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 18px;box-shadow:var(--sh)}
+.formcard .fhead b{display:block;font-size:1.14rem;font-weight:800;letter-spacing:-0.01em}
+.formcard .fhead span{display:block;font-size:0.82rem;color:var(--muted);margin:5px 0 14px}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:0.78rem;font-weight:700;margin-bottom:4px}
+.field label .req{color:var(--clay-deep)}
+.field .inp{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--sand);overflow:hidden}
+.field .inp:focus-within{border-color:var(--clay);background:#fff}
+.field .inp.bad{border-color:var(--red)}
+.field .flag{padding:0 10px;font-size:1.05rem;border-right:1px solid var(--line);align-self:stretch;display:flex;align-items:center}
+.field input{flex:1;width:100%;padding:11px 13px;border:0;background:transparent;font-family:var(--mont);font-size:0.95rem;color:var(--ink)}
+.field input:focus{outline:none}
+.formcard .cta{width:100%;margin-top:6px;padding:14px 32px}
+.formcard .fine{display:block;font-size:0.74rem;color:var(--muted);margin-top:11px;text-align:center}
+.ferr{display:none;font-size:0.8rem;font-weight:600;color:var(--red);margin:2px 0 8px}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+@media(max-width:480px){.field input{font-size:16px}}
+
+/* ---- veiviser (Badstugutta /b/ er fasit: 2–3 trykk per skjerm, auto-videre, «1 av 3», kontakt sist) ---- */
+.wprog{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.wprog .wtxt{font-size:0.72rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.wprog .bar{flex:1;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.wprog .bar i{display:block;height:100%;background:var(--clay);transition:.3s}
+.wstep{display:none}
+.wstep.on{display:block;animation:wfade .25s ease}
+@keyframes wfade{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.qual{margin-bottom:14px}
+.qual .q{font-size:0.86rem;font-weight:700;margin-bottom:8px}
+.qual .opts{display:flex;flex-wrap:wrap;gap:7px}
+.qual .opt{border:1.5px solid var(--line);background:var(--sand);border-radius:var(--pill);padding:9px 15px;font-size:0.86rem;font-weight:600;cursor:pointer;transition:.15s;font-family:var(--mont);color:var(--ink)}
+.qual .opt:hover{border-color:var(--clay)}
+.qual .opt.on{background:var(--clay);border-color:var(--clay);color:#fff}
+/* bilde-valg (skjerm 1) */
+.qual .opts.pics{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qual .opt.pic{border-radius:14px;padding:0 0 9px;overflow:hidden;background:var(--white);text-align:center;display:flex;flex-direction:column;align-items:stretch}
+.qual .opt.pic img{width:100%;height:86px;object-fit:cover;margin-bottom:8px;pointer-events:none}
+.qual .opt.pic span{display:block;font-size:0.84rem;font-weight:700;line-height:1.2;padding:0 6px;pointer-events:none}
+.qual .opt.pic small{display:block;font-size:0.7rem;font-weight:500;color:var(--muted);margin-top:1px;pointer-events:none}
+.qual .opt.pic.on{background:var(--clay);color:#fff;box-shadow:0 0 0 2px var(--clay)}
+.qual .opt.pic.on small{color:rgba(255,255,255,.8)}
+.qual .opt.wide{grid-column:1 / -1;border-radius:var(--pill);padding:10px 15px;background:var(--sand)}
+.qual .opt.wide.on{background:var(--clay)}
+.wback{display:block;margin:10px auto 0;background:none;border:0;font-family:var(--mont);font-size:0.76rem;font-weight:600;color:var(--muted);cursor:pointer;text-decoration:underline}
+.qsum{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.qsum b{background:var(--clay-tint);color:var(--clay-deep);font-size:0.72rem;font-weight:700;border-radius:var(--pill);padding:4px 10px}
+@media(max-width:480px){.qual .opt.pic img{height:74px}}
+
+@media(max-width:900px){
+  .hero{padding:22px 0 42px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "form" "rest";gap:0}
+  .hero-head h1{margin-bottom:14px}
+  .hero .hlede{margin:0 0 16px}
+  .hero-form{margin-bottom:24px}
+  .hero .blist{margin-top:0}
+}
+@media(max-width:480px){.h-xl{font-size:1.75rem}}
+
+/* ---- modal popup ---- */
+.modal-overlay{position:fixed;inset:0;z-index:200;background:rgba(7,21,35,.55);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:.3s}
+.modal-overlay.show{opacity:1;pointer-events:auto}
+.modal{background:var(--cream);border-radius:24px;max-width:520px;width:100%;overflow:auto;max-height:92vh;box-shadow:0 50px 100px -30px rgba(0,0,0,.55);transform:translateY(20px) scale(.97);transition:.35s cubic-bezier(.2,.7,.2,1)}
+.modal-overlay.show .modal{transform:none}
+.modal .mbody{padding:34px 32px;position:relative}
+.modal .mbody h3{font-size:1.9rem;line-height:1.05;margin:4px 0 4px;text-align:center}
+.modal .close{position:absolute;top:13px;right:15px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:0.95rem;color:var(--muted);transition:.2s}
+.modal .close:hover{background:var(--dark);color:#fff}
+@media(max-width:620px){.modal .mbody{padding:28px 22px}}
+.rev-score .n{white-space:nowrap}
+@media(max-width:760px){.cta .t{white-space:nowrap}.darkband .cta{padding-left:20px;padding-right:20px}}
+</style>
+<!-- Microsoft Clarity (prosjekt «Arcads» y2br1kx6o7) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "y2br1kx6o7");
+</script>
+</head>
+<body id="top">
+<header class="topbar"><div class="wrap">
+<img class="logo" src="img/logo-badstugutta.png" alt="Badstugutta" width="120" height="30">
+<div><span class="rate"><span class="stars">★★★★★</span> 5 av 5 stjerner på Google <small>· over 60 anmeldelser</small></span></div>
+</div></header>
+<div class="strip">Fri frakt på badstuer <span class="hl">i hele Norge</span></div>
+<section class="hero"><div class="wrap"><div class="hero-grid">
+<div class="hero-head"><h1 class="h-xl">Utebadstue til hytta, med din egen utsikt</h1>
+<p class="hlede">Vi tar hånd om hele prosessen, bortsett fra svettingen.</p></div>
+<div class="hero-rest"><ul class="blist">
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Vi løfter den på plass med kranbil, eller helikopter der det trengs</li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Du har samme kontaktperson hele veien</li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Over 300 prosjekter levert i hele Norge</li></ul>
+<div class="offer">
+<div class="tile"><img src="img/inne-fjord.jpg" alt="Inne i en Smokin'Barrel med utsikt mot fjorden"><b>Din badstue</b><span class="pr">levert på hytta</span></div>
+<div class="plus">+</div>
+<div class="tile"><img src="img/kran-helikopter.jpg" alt="Badstue som løftes på plass med kranbil og helikopter"><b>Fri frakt</b><span class="pr">i hele Norge</span></div>
+</div></div>
+<div class="hero-form">
+        <div class="formcard" id="formcard">
+          <div class="fhead">
+            <b>F&aring; tilbud p&aring; dr&oslash;mmebadstuen</b>
+            <span>Noen raske trykk, s&aring; sender vi tilbudet p&aring; e-post. Du f&aring;r svar innen 24 timer.</span>
+          </div>
+          <form id="leadForm" novalidate>
+            <div class="wprog"><span class="wtxt" id="wTxt">1 av 3</span><span class="bar"><i id="wBar" style="width:33%"></i></span></div>
+            <div class="wstep on">
+              <div class="qual" data-key="badstutype">
+                <div class="q">Hvilken badstue ser du for deg?</div>
+                <div class="opts pics"><button type="button" class="opt pic" data-v="Badstutønne"><img src="img/tonne-skog.jpg" alt=""><span>Badstutønne</span><small>som Smokin'Barrel</small></button><button type="button" class="opt pic" data-v="Rund kube"><img src="img/kube.jpg" alt=""><span>Rund kube</span><small>som Dice Pocket</small></button><button type="button" class="opt pic" data-v="Glassfront"><img src="img/glassfront.jpg" alt=""><span>Glassfront</span><small>som Patio S</small></button><button type="button" class="opt pic" data-v="Med omkledningsrom"><img src="img/omkledning.jpg" alt=""><span>Med omkledningsrom</span><small>som Patio M</small></button><button type="button" class="opt wide" data-v="Vet ikke, vil ha r&aring;d">Vet ikke enn&aring;, jeg vil ha r&aring;d</button>
+                </div>
+              </div>
+            </div>
+            <div class="wstep">
+              <div class="qual" data-key="plassering">
+                <div class="q">Hvor skal badstuen st&aring;?</div>
+                <div class="opts"><button type="button" class="opt">Hjemme</button><button type="button" class="opt">P&aring; hytta</button><button type="button" class="opt">Ikke bestemt</button></div>
+              </div>
+              <div class="qual" data-key="tidsplan">
+                <div class="q">N&aring;r vil du ha den p&aring; plass?</div>
+                <div class="opts"><button type="button" class="opt">S&aring; snart som mulig</button><button type="button" class="opt">I l&oslash;pet av &aring;ret</button><button type="button" class="opt">Ser meg bare om</button></div>
+              </div>
+              </div>
+            <div class="wstep">
+              <div class="qsum" id="qSum"></div>
+              <div class="field">
+                <label for="name">Navn <span class="req">*</span></label>
+                <div class="inp"><input type="text" id="name" name="name" autocomplete="name" placeholder="Navnet ditt" required></div>
+              </div>
+              <div class="field">
+                <label for="phone">Mobil <span class="req">*</span></label>
+                <div class="inp"><span class="flag">&#127475;&#127476;</span><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Mobilnummeret ditt" required></div>
+              </div>
+              <div class="field">
+                <label for="email">E-post <span class="req">*</span></label>
+                <div class="inp"><input type="email" id="email" name="email" autocomplete="email" placeholder="Hit sender vi tilbudet" required></div>
+              </div>
+              <input type="hidden" name="interest" value="Tilbud utebadstue">
+              <input type="hidden" name="message" value="">
+              <div class="hp" aria-hidden="true"><label>Firma<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>
+              <div class="ferr" id="formErr"></div>
+              <button type="submit" class="cta" id="leadBtn"><span class="t">Send meg tilbud<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="sub">Helt uforpliktende</span></button>
+            </div>
+            <button type="button" class="wback" id="wBack" style="display:none">&larr; Tilbake</button>
+            <input type="hidden" name="badstutype"><input type="hidden" name="plassering"><input type="hidden" name="tidsplan">
+          </form>
+          <span class="fine">Vi deler aldri opplysningene dine med andre.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap"><div class="split">
+<div class="s-media reveal"><div class="caro" id="caro"><div class="track">
+<img src="img/inne-skog.jpg" alt="Fyr i ovnen og utsikt mot skogen fra en Smokin'Barrel">
+<img src="img/brygge.jpg" alt="Badstue med utsikt mot brygga">
+<img src="img/tonne-fjord.jpg" alt="Badstutønne ved fjorden">
+<img src="img/lofoten.jpg" alt="Badstutønne på kaia">
+</div>
+<button class="ar l" aria-label="Forrige"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="ar r" aria-label="Neste"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="dots"></div></div></div>
+<div class="reveal"><span class="eyebrow">Hvorfor Badstugutta?</span>
+<h2 class="h-lg" style="margin:12px 0 22px">Du bestemmer hvor den skal stå, så hjelper vi deg med resten</h2>
+<ul class="feat">
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h4>Levert helt fram til hytta</h4><p>Med kranbil, eller helikopter hvis veien stopper før hytta gjør det. Montering kan bestilles i tillegg.</p></div></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h4>De fleste er framme på ca. 4 uker</h4><p>Enkelte modeller kan ta opptil 10 uker. Du får leveringstiden skriftlig før du bestiller.</p></div></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h4>Én fast kontaktperson</h4><p>Du snakker med den samme gjennom hele prosjektet.</p></div></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h4>Minst 24 måneders garanti</h4><p>Den dekker produksjonsfeil på alle badstuene våre.</p></div></li>
+</ul></div></div></div></section>
+<section class="section"><div class="wrap">
+<div class="darkband reveal"><span class="eyebrow">Smokin'Barrel, vår egen badstutønne</span>
+<h2 class="h-lg">Velg lengden, benkene og vinduet, så bygger du din egen favorittplass</h2>
+<p>Smokin'Barrel kommer fra 2 til 5 meter, med vedfyrt eller elektrisk ovn. Du kan få den ferdigbygget eller som byggesett.</p>
+<div style="margin-top:26px"><a href="#top" class="cta lg jump"><span class="t">Få tilbud på badstue<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="sub">Helt uforpliktende</span></a></div></div></div></section>
+<section class="section" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<div class="center" style="max-width:560px;margin:0 auto 32px"><span class="eyebrow">Slik går det for seg</span><h2 class="h-lg" style="margin-top:12px">Dette skjer når du ber om tilbud</h2></div>
+<div class="inc-card reveal"><div class="body"><ul class="inc-list">
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Du trykker deg gjennom skjemaet</b> og forteller hvilken badstue du ser for deg</span></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Du får svar innen 24 timer</b> fra den som blir kontaktpersonen din</span></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Du får gratis rådgivning</b> om modell, ovn og plassering, helt uforpliktende</span></li>
+<li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Du får leveringstiden skriftlig</b> før du bestemmer deg</span></li></ul>
+<div class="pricebar"><span class="ord">Tilbud og rådgivning</span><span class="now">Gratis <small>· helt uforpliktende</small></span></div></div>
+<div class="pic"><img src="img/tonne-skog.jpg" alt="Smokin'Barrel badstutønne i skogen"></div></div></div></section>
+<section class="section"><div class="wrap">
+<div class="rev-head reveal"><span class="eyebrow muted">Anmeldelser</span><h2 class="h-lg center" style="margin:6px 0 16px">Dette sier kundene våre</h2>
+<div class="rev-score"><span class="n">5 av 5</span><span class="stars">★★★★★</span><small>over 60 anmeldelser på Google</small></div></div>
+<div class="rev-grid">
+<div class="rev-card reveal"><div class="top"><span class="stars">★★★★★</span><span class="g">Bekreftet kjøp</span></div><p>«Fungerer perfekt, tåler vind og vær. God plass til flere. Vinduer som gir god utsikt. Blir raskt varme.»</p><div class="rev-by"><b>Erlend Hildring A.</b><span>Verifisert kunde · badstugutta.no</span></div></div>
+<div class="rev-card reveal"><div class="top"><span class="stars">★★★★★</span><span class="g">Bekreftet kjøp</span></div><p>«Rask levering, godt pakket, og god kvalitet på produktet. Disse gutta kan det.»</p><div class="rev-by"><b>Filip R.</b><span>Verifisert kunde · badstugutta.no</span></div></div>
+<div class="rev-card reveal"><div class="top"><span class="stars">★★★★★</span><span class="g">Bekreftet kjøp</span></div><p>«Super personlig service og rask levering!»</p><div class="rev-by"><b>Erik A.</b><span>Verifisert kunde · badstugutta.no</span></div></div>
+</div></div></section>
+<section class="section" style="background:var(--white);border-top:1px solid var(--line)"><div class="wrap">
+<div class="center" style="max-width:560px;margin:0 auto"><span class="eyebrow">Spørsmål og svar</span><h2 class="h-lg" style="margin-top:12px">Det folk lurer på</h2></div>
+<div class="faq reveal">
+<details open><summary>Hvor lang er leveringstiden?<span class="pm">+</span></summary><div class="ans">De fleste badstuene leveres på ca. 4 uker, mens enkelte modeller kan ta opptil 10 uker. Vi bekrefter alltid leveringstiden skriftlig før du bestiller.</div></details>
+<details><summary>Hva om det er vanskelig å komme til hytta?<span class="pm">+</span></summary><div class="ans">Vi løfter badstuen på plass med kranbil, eller helikopter der tilkomsten krever det. Den kan også bygges på stedet.</div></details>
+<details><summary>Kan dere montere den også?<span class="pm">+</span></summary><div class="ans">Ja, montering kan bestilles som en tilleggstjeneste. Du kan også montere selv hvis du har lyst.</div></details>
+<details><summary>Kan jeg velge mellom vedfyrt og elektrisk ovn?<span class="pm">+</span></summary><div class="ans">Ja, på Smokin'Barrel velger du selv. Vi hjelper deg gjerne med å finne ut hva som passer best på hytta.</div></details>
+<details><summary>Hvilken garanti får jeg?<span class="pm">+</span></summary><div class="ans">Alle badstuene har minst 24 måneders garanti mot produksjonsfeil. Ovnene har egen produsentgaranti, vanligvis 3 år.</div></details>
+<details><summary>Kan jeg dele opp betalingen?<span class="pm">+</span></summary><div class="ans">Ja, du kan betale over tid med Klarna eller Resurs Bank.</div></details>
+</div></div></section>
+<section class="section"><div class="wrap center reveal"><h2 class="h-lg" style="margin:0 0 24px">Hvilken utsikt vil du ha fra badstuen din?</h2><a href="#top" class="cta lg jump"><span class="t">Få tilbud på badstue<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="sub">Helt uforpliktende</span></a></div></section>
+<footer class="footer"><div class="wrap"><img src="img/logo-badstugutta.png" alt="Badstugutta">
+<div class="rate"><span class="stars">★★★★★</span> 5 av 5 stjerner på Google, over 60 anmeldelser</div>
+<div class="reg">Badstugutta AS · Org.nr 934 223 624<br>Fri frakt på badstuer · Minst 24 måneders garanti · Delbetaling med Klarna<br><span style="opacity:.6">Forslag</span></div></div></footer>
+<!-- ===== POPUP (kun snarvei til skjemaet, aldri eget skjema, aldri under utfylling) ===== -->
+<div class="modal-overlay" id="popup" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="F&aring; tilbud p&aring; badstue">
+    <div class="mbody">
+      <button class="close" id="popupClose" aria-label="Lukk">&#10005;</button>
+      <div style="text-align:center">
+        <h3>Se for deg f&oslash;rste kvelden i din egen badstue</h3>
+        <p style="font-size:1.0rem;color:var(--muted);margin:8px 0 20px">Med noen raske trykk f&aring;r du et uforpliktende tilbud p&aring; e-post.</p>
+      </div>
+      <ul style="list-style:none;display:grid;gap:11px;margin:0 auto 22px;max-width:380px;text-align:left">
+        <li style="display:flex;align-items:flex-start;gap:11px;font-size:0.96rem;font-weight:600;color:var(--ink2)"><span class="chk" style="margin-top:2px"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span>Tilbud p&aring; badstuen du vil ha, levert hos deg</span></li>
+        <li style="display:flex;align-items:flex-start;gap:11px;font-size:0.96rem;font-weight:600;color:var(--ink2)"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-width="3"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span>Fri frakt i hele Norge</span></li>
+      </ul>
+      <div style="text-align:center">
+        <button type="button" class="cta lg" id="popupGo" style="width:100%"><span class="t">Ta meg til skjemaet<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span class="sub">Helt uforpliktende</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ---- karusell ---- */
+(function(){
+  var c=document.getElementById('caro'); if(!c)return;
+  var track=c.querySelector('.track'), imgs=track.children, dotsWrap=c.querySelector('.dots'), i=0;
+  for(var k=0;k<imgs.length;k++){var b=document.createElement('b'); if(k===0)b.className='on'; dotsWrap.appendChild(b);}
+  var dots=dotsWrap.children;
+  function go(n){i=(n+imgs.length)%imgs.length; track.style.transform='translateX(-'+(i*100)+'%)'; for(var k=0;k<dots.length;k++)dots[k].className=(k===i?'on':'');}
+  c.querySelector('.ar.l').addEventListener('click',function(){go(i-1);});
+  c.querySelector('.ar.r').addEventListener('click',function(){go(i+1);});
+  var auto=setInterval(function(){go(i+1);},4500);
+  c.addEventListener('mouseenter',function(){clearInterval(auto);});
+  c.addEventListener('touchstart',function(){clearInterval(auto);},{passive:true});
+})();
+
+/* ---- smooth scroll ---- */
+function scrollToY(y,dur){var s=window.pageYOffset,d=y-s,t0=null;function f(t){if(t0===null)t0=t;var p=Math.min((t-t0)/dur,1);var e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;window.scrollTo(0,s+d*e);if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+function goForm(){window.lpWantsForm=true;var t=document.getElementById('formcard');if(t)scrollToY(Math.max(0,t.getBoundingClientRect().top+window.pageYOffset-12),500);}
+document.querySelectorAll('a.jump').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();goForm();});});
+
+/* ---- scroll reveal ---- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+/* ---- før/etter-slider ---- */
+(function(){
+  var ba=document.getElementById('ba'); if(!ba)return; var nede=false;
+  function sett(x){var r=ba.getBoundingClientRect();var p=((x-r.left)/r.width)*100;ba.style.setProperty('--x',Math.max(0,Math.min(100,p))+'%');}
+  ba.addEventListener('pointerdown',function(e){nede=true;ba.setPointerCapture(e.pointerId);sett(e.clientX);});
+  ba.addEventListener('pointermove',function(e){if(nede)sett(e.clientX);});
+  ba.addEventListener('pointerup',function(){nede=false;});
+  ba.addEventListener('pointercancel',function(){nede=false;});
+  ba.tabIndex=0;
+  ba.addEventListener('keydown',function(e){var n=parseFloat(getComputedStyle(ba).getPropertyValue('--x'))||50;
+    if(e.key==='ArrowLeft'){ba.style.setProperty('--x',Math.max(0,n-5)+'%');e.preventDefault();}
+    if(e.key==='ArrowRight'){ba.style.setProperty('--x',Math.min(100,n+5)+'%');e.preventDefault();}});
+})();
+
+/* ===== VEIVISER (trykkvalg, auto-videre, «X av 3», kontakt sist) ===== */
+(function(){
+  var form=document.getElementById('leadForm'); if(!form)return;
+  var steps=[].slice.call(form.querySelectorAll('.wstep')), cur=0;
+  var txt=document.getElementById('wTxt'), bar=document.getElementById('wBar'), back=document.getElementById('wBack');
+  function show(n){cur=n;steps.forEach(function(s,k){s.classList.toggle('on',k===n);});
+    txt.textContent=(n+1)+' av '+steps.length; bar.style.width=((n+1)/steps.length*100)+'%';
+    back.style.display=n>0?'block':'none';
+    if(n===steps.length-1){var sum=document.getElementById('qSum');sum.innerHTML='';
+      ['badstutype','plassering','tidsplan'].forEach(function(k){var v=form[k].value;if(v){var b=document.createElement('b');b.textContent=v;sum.appendChild(b);}});}}
+  function stepDone(s){var ok=true;[].forEach.call(s.querySelectorAll('.qual[data-key]'),function(g){if(!g.querySelector('.opt.on'))ok=false;});return ok;}
+  [].forEach.call(form.querySelectorAll('.qual[data-key]'),function(g){
+    var key=g.getAttribute('data-key');
+    [].forEach.call(g.querySelectorAll('.opt'),function(b){b.addEventListener('click',function(){
+      [].forEach.call(g.querySelectorAll('.opt'),function(o){o.classList.remove('on');});
+      b.classList.add('on'); form[key].value=b.getAttribute('data-v')||b.textContent;
+      var s=steps[cur]; if(s.contains(g)){if(stepDone(s)){setTimeout(function(){if(cur<steps.length-1)show(cur+1);},260);}}
+    });});
+  });
+  back.addEventListener('click',function(){if(cur>0)show(cur-1);});
+  /* modellkortene: «Velg …» fyller skjerm 1 og tar deg til skjemaet */
+  document.querySelectorAll('.velg').forEach(function(btn){btn.addEventListener('click',function(){
+    var v=btn.getAttribute('data-v'); show(0);
+    [].forEach.call(form.querySelectorAll('.qual[data-key="badstutype"] .opt'),function(o){if(o.getAttribute('data-v')===v)o.click();});
+    goForm();});});
+  window.lpShowStep=show;
+})();
+
+/* LEAD-SKJEMA: MAKE_WEBHOOK_URL er tom til siden tas i bruk. */
+var MAKE_WEBHOOK_URL='';
+var TAKK_URL='takk.html';
+
+function bgNormTlf(p){var d=(p||'').replace(/[^0-9+]/g,'');
+  if(/^[49][0-9]{7}$/.test(d))return '+47'+d;
+  if(/^0047/.test(d))return '+47'+d.slice(4); return d;}
+
+document.getElementById('leadForm').addEventListener('submit',function(e){
+  e.preventDefault(); var f=e.target, err=document.getElementById('formErr');
+  if(f.company.value){window.location.href=TAKK_URL;return;}
+  var bad=[];
+  if(!f.name.value.trim())bad.push(f.name);
+  var tlf=bgNormTlf(f.phone.value); if(!/^\+47[49][0-9]{7}$/.test(tlf)&&!/^\+[0-9]{8,15}$/.test(tlf))bad.push(f.phone);
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim()))bad.push(f.email);
+  [f.name,f.phone,f.email].forEach(function(el){el.closest('.inp').classList.toggle('bad',bad.indexOf(el)>-1);});
+  if(bad.length){err.textContent='Sjekk feltene som er merket i rødt.';err.style.display='block';bad[0].focus();return;}
+  err.style.display='none';
+  f.message.value='Type: '+(f.badstutype.value||'-')+' | Plassering: '+(f.plassering.value||'-')+' | Når: '+(f.tidsplan.value||'-');
+  var btn=document.getElementById('leadBtn'); btn.disabled=true; btn.style.opacity='.7';
+  var params=new URLSearchParams(window.location.search);
+  var data={name:f.name.value.trim(),phone:tlf,email:f.email.value.trim(),
+    interest:f.interest.value,message:f.message.value,badstutype:f.badstutype.value,
+    plassering:f.plassering.value,tidsplan:f.tidsplan.value,
+    page:'badstugutta-no',side_url:window.location.href,gclid:params.get('gclid')||''};
+  if(MAKE_WEBHOOK_URL){
+    var body=new URLSearchParams();
+    for(var k in data){if(data.hasOwnProperty(k))body.append(k,data[k]==null?'':data[k]);}
+    try{if(!(navigator.sendBeacon&&navigator.sendBeacon(MAKE_WEBHOOK_URL,body)))
+      fetch(MAKE_WEBHOOK_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()});
+    }catch(x){}
+  }
+  try{sessionStorage.setItem('bgd_lead_done','1');}catch(x){}
+  setTimeout(function(){window.location.href=TAKK_URL;},400);
+});
+
+/* popup: exit-intent eller 45 s uten aktivitet */
+var overlay=document.getElementById('popup');
+if(overlay){
+  var ferdig=function(){try{return sessionStorage.getItem('bgd_popup_done')||sessionStorage.getItem('bgd_lead_done');}catch(e){return false;}};
+  var apne=function(){if(ferdig()||window.lpWantsForm)return;
+    if(window.lpPopupBlocked&&window.lpPopupBlocked()){if(!window.lpFormTouched)setTimeout(apne,5000);return;}
+    overlay.classList.add('show');overlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';};
+  var lukk=function(){overlay.classList.remove('show');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';try{sessionStorage.setItem('bgd_popup_done','1');}catch(e){}};
+  var idle,t0=Date.now();var reset=function(){clearTimeout(idle);idle=setTimeout(apne,45000);};
+  ['scroll','mousemove','keydown','touchstart','click'].forEach(function(ev){window.addEventListener(ev,reset,{passive:true});});reset();
+  document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<8&&Date.now()-t0>10000)apne();});
+  document.getElementById('popupClose').addEventListener('click',lukk);
+  overlay.addEventListener('click',function(e){if(e.target===overlay)lukk();});
+  document.getElementById('popupGo').addEventListener('click',function(){lukk();goForm();});
+}
+</script>
+
+<!-- ===== SKJEMA-MINNE + POPUP-SPERRE (docs/lp-skjema-minne-popup-sperre-2026-09.md) =====
+     1) Alt brukeren fyller inn (felter + pills) lagres i sessionStorage og fylles inn igjen ved reload.
+     2) Popupen åpnes ALDRI mens skjemaet er på skjermen eller brukeren har begynt å fylle det ut.
+     NB: ingen og-tegn (ampersand) i denne blokka (WordPress entitet-konverterer dem). -->
+<script>
+(function(){
+  var KEY='bgd_form_v1',TKEY='bgd_form_touched';
+  var hero=document.getElementById('leadForm'); if(!hero)return;
+  function load(){try{return JSON.parse(sessionStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function save(o){try{sessionStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  function touch(){window.lpFormTouched=true;try{sessionStorage.setItem(TKEY,'1');}catch(e){}}
+  try{if(sessionStorage.getItem(TKEY))window.lpFormTouched=true;}catch(e){}
+  function skip(el){if(el.type==='hidden')return true;if(el.type==='submit')return true;if(el.name==='company')return true;if(el.closest('.hp'))return true;return false;}
+  function collect(f){var o=load();
+    [].forEach.call(f.querySelectorAll('input[name]'),function(el){if(skip(el))return;if(el.value)o[el.name]=el.value;});
+    [].forEach.call(f.querySelectorAll('.qual[data-key]'),function(g){var on=g.querySelector('.opt.on');if(on)o[g.getAttribute('data-key')]=on.getAttribute('data-v')||on.textContent;});
+    save(o);return o;}
+  function fillText(f,o){[].forEach.call(f.querySelectorAll('input[name]'),function(el){if(skip(el))return;var v=o[el.name];if(v==null)return;if(!el.value)el.value=v;});}
+  function fillPills(f,o){var groups=[].slice.call(f.querySelectorAll('.qual[data-key]')),i=0;
+    (function next(){if(i>=groups.length)return;var g=groups[i++],v=o[g.getAttribute('data-key')];
+      if(v){if(!g.querySelector('.opt.on')){var hit=null;[].forEach.call(g.querySelectorAll('.opt'),function(b){if(!hit){if((b.getAttribute('data-v')||b.textContent)===v)hit=b;}});
+        if(hit){hit.click();setTimeout(next,320);return;}}}
+      next();})();}
+  var saved=load();
+  fillText(hero,saved);
+  hero.addEventListener('input',function(){collect(hero);touch();});
+  hero.addEventListener('change',function(){collect(hero);touch();});
+  hero.addEventListener('focusin',touch);
+  hero.addEventListener('click',function(e){if(e.target.closest('.opt,button,input,label'))touch();if(e.target.closest('.opt'))setTimeout(function(){collect(hero);},0);});
+  fillPills(hero,saved);
+  function formVisible(){var r=hero.getBoundingClientRect();if(r.bottom<=0)return false;if(r.top>=window.innerHeight)return false;return true;}
+  window.lpPopupBlocked=function(){if(window.lpFormTouched)return true;return formVisible();};
+})();
+</script>
+</body>
+</html>
