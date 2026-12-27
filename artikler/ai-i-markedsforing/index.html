@@ -108,13 +108,13 @@ fbq('track','PageView');
   <tbody>
     <tr><td>Voiceover</td><td>Lager norsk stemme fra manus, i flere versjoner</td><td>Skriver manus, hører på hver versjon og velger</td></tr>
     <tr><td>Motion-annonser</td><td>Skriver koden som animerer scenene</td><td>Bestemmer vinkel og krok, godkjenner hver frame som skal ut</td></tr>
-    <tr><td>Søketermer</td><td>Går gjennom søketermrapporten og foreslår negative søkeord</td><td>Godkjenner eller avviser hvert forslag før noe endres</td></tr>
+    <tr><td>Søketermer</td><td>Går gjennom søketermrapporten og foreslår negative søkeord</td><td>Avgjør alt som ikke er åpenbart feil søk</td></tr>
     <tr><td>Annonsetekst</td><td>Første utkast til overskrifter og beskrivelser</td><td>Faktasjekker hver påstand mot kundens nettside, skriver om</td></tr>
     <tr><td>Rapporter</td><td>Henter tall fra Google Ads og Meta og setter dem opp</td><td>Leser tallene og bestemmer hva som skal justeres</td></tr>
-    <tr><td>Budsjett, bud og pauser</td><td>Ingenting</td><td>Alt. Ingen endring av budsjett eller status uten at Victor har sagt ja</td></tr>
+    <tr><td>Budsjett, bud og pauser</td><td>Kan stoppe én Google-annonse som klart taper, per konto per dag. Rører aldri budsjett eller bud</td><td>Budsjett og bud endres aldri uten at Victor har sagt ja</td></tr>
   </tbody>
 </table>
-<p>Det siste punktet er bevisst. Vi lar AI foreslå, men ikke trykke på knapper som endrer noe som allerede går i en kundes konto. En feil der koster ekte penger før noen oppdager den.</p>
+<p>Det siste punktet er bevisst. AI får stoppe én Google-annonse som klart taper, og utelukke åpenbart feil søk. Alt annet foreslår den bare. En feil der koster ekte penger før noen oppdager den.</p>
 <h2 id="annonseproduksjon-der-ai-sparer-mest-tid">Annonseproduksjon: der AI sparer mest tid</h2>
 <p>Motion-annonser med norsk voiceover er det tydeligste eksempelet. Vi lager dem uten designer, uten filming og uten After Effects, med seks verktøy:</p>
 <ul>
@@ -133,7 +133,7 @@ fbq('track','PageView');
 <p>Hele oppskriften, med malene vi bruker, står i <a href="/artikler/motion-annonser-med-ai/">slik lager vi motion-annonser med AI</a>. Statics og UGC lager vi også internt, men UGC-videoene har ekte mennesker foran kamera. <a href="/kreativ-produksjon/">Mer om kreativ produksjon.</a></p>
 
 <h2 id="analyse-ai-sorterer-vi-bestemmer">Analyse: AI sorterer, vi bestemmer</h2>
-<p>Hver uke henter et script søketermene fra Google Ads-kontoene vi drifter. AI sorterer dem og foreslår negative søkeord, plasseringer som bør vekk og annonser som underpresterer. Forslagene kommer til oss, ikke rett inn i kontoen. Et eksempel på hva gjennomgangen finner: i flyttevask-kontoen kostet søket «billig flyttevask oslo» 298 kr i juni og juli uten et eneste lead. Nå er det et negativt søkeord.</p>
+<p>Hver uke henter et script søketermene fra Google Ads-kontoene vi drifter. AI sorterer dem og foreslår negative søkeord, plasseringer som bør vekk og annonser som underpresterer. Åpenbart feil søk utelukkes automatisk. Resten kommer til oss som forslag. Et eksempel på hva gjennomgangen finner: i flyttevask-kontoen kostet søket «billig flyttevask oslo» 298 kr i juni og juli uten et eneste lead. Nå er det et negativt søkeord.</p>
 <p>Tallene i tabellene på arcads.no, som konverteringsratene i <a href="/artikler/ordliste/">ordlisten</a>, hentes på samme måte, rett fra Google Ads-APIet, og leses av et menneske før de publiseres.</p>
 <div class="midcta"><p><b>Vil du se hva vi ville gjort for deg?</b> Send oss nettsiden, så får du et gratis forslag til annonser og landingsside.</p><a href="#book">Få forslaget →</a></div>
 <h2 id="googles-egne-ai-kampanjer-og-nar-de-lurer-deg">Googles egne AI-kampanjer, og når de lurer deg</h2>
@@ -152,7 +152,7 @@ fbq('track','PageView');
   <li><b>Falske anmeldelser og sitater.</b> Sitatene vi bruker, er ekte og navngitt, som «Vi får flere leads enn noensinne!! Amazing» fra Elliot i Badstugutta.</li>
   <li><b>Oppdiktede tall og løfter.</b> AI skriver gjerne «10x flere kunder» hvis du lar den. Hver påstand i en annonse skal finnes på kundens egen nettside eller i tallene våre, og vi faktasjekker før noe publiseres.</li>
   <li><b>Før og etter-bilder for klinikker.</b> Verken ekte eller generert.</li>
-  <li><b>Beslutninger om penger.</b> Budsjett, bud, pauser og sletting gjør vi selv, etter å ha lest tallene.</li>
+  <li><b>Beslutninger om penger.</b> Budsjett, bud og sletting gjør vi selv, etter å ha lest tallene.</li>
 </ul>
 <p>Grunnen er enkel: en annonse som lover noe bedriften ikke kan holde, gir dyre klikk og skuffede kunder. Og en AI-generert «kunde» som blir avslørt, koster mer tillit enn den noen gang vant.</p>
 
@@ -395,6 +395,7 @@ fbq('track','PageView');
       <div class="fcol">
         <div class="fh2">Selskap</div>
         <a href="/om-oss/">Om oss</a>
+        <a href="/er-arcads-seriost/">Er Arcads seriøst?</a>
         <a href="/pris/">Pris</a>
         <a href="/caser/">Caser</a>
         <a href="/markedsforingsbyra-skien/">Markedsføringsbyrå i Skien</a>
