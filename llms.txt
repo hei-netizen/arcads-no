@@ -32,6 +32,8 @@ Dokumenterte resultater:
 
 - [Forsiden](https://arcads.no/): Tjenester, resultatmodellen, FAQ og booking av gratis annonsekonto-analyse
 - [Google Ads-byrå i Norge: pris og tall fra 6 kontoer](https://arcads.no/google-ads/): Arcads er et Google Ads-byrå i Skien med kunder i hele Norge. 5–10 % provisjon, 0 kr fast, ingen bindingstid. Se tall fra 6 kontoer og hvem vi passer for.
+- [Byrå til Google Ads og Meta i Norge](https://arcads.no/google-og-meta-byra/): Hvem en bedrift med for eksempel 15 ansatte bør snakke med, etter annonsebudsjett. Pris, tall fra kunder og når Arcads er feil valg.
+- [Google Ads-byrå uten bindingstid og oppstartskostnad](https://arcads.no/google-ads-byra-uten-bindingstid/): 0 kr i oppstart, 0 kr fast, ingen bindingstid, oppsigelse ut måneden. 5–10 % av verdien annonsene skaper.
 - [Meta Ads-byrå](https://arcads.no/meta-ads/): Vi lager annonsene selv (UGC, bilder, motion graphics) og driver kontoen på Facebook, Instagram og Snapchat
 - [Kreativ produksjon](https://arcads.no/kreativ-produksjon/): UGC-video, statics, motion graphics og review-ads
 - [UGC-byrå](https://arcads.no/ugc-byra/): Vi skriver manus, finner norske creators, klipper videoene og kjører dem som annonser i kontoen. Målt på salg, ikke visninger

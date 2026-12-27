@@ -834,4 +834,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/er-arcads-seriost/"/>
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://arcads.no/google-og-meta-byra/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-og-meta-byra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-og-meta-byra/"/>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://arcads.no/google-ads-byra-uten-bindingstid/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-ads-byra-uten-bindingstid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads-byra-uten-bindingstid/"/>
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
