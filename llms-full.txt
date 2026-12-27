@@ -1334,6 +1334,101 @@ Etter 310 kr per booking på retargeting, 413 kr i snitt
 
 ---
 
+# Hvorfor blir Facebook-annonsene dyrere? Finn årsaken
+URL: https://arcads.no/artikler/facebook-annonser-blir-dyrere/
+
+Artikkel og kalkulator
+# Facebook-annonsene gikk bra i starten, men nå blir det bare dyrere. Hva har skjedd?
+Prisen per kunde kan stige på tre måter: visningene blir dyrere, færre klikker, eller færre kjøper eller tar kontakt etter klikket. Finn ut hvilken det er før du lager nye annonser. Vi har målt det i norske annonsekontoer, og du kan regne på dine egne tall i kalkulatoren.
+Av Jona Helgen, Arcads · Oppdatert 27. desember 20267 min lesing
+Kort svar: Det er lett å tro at annonsene er slitt ut. I kontoene vi drev i 2026, passet det bare på tre av ti prisøkninger. Ti ganger steg prisen per henvendelse eller salg med 20 % eller mer fra én fireukersperiode til den neste. I seks av dem var hovedårsaken at færre kjøpte eller tok kontakt etter klikket. I tre klikket færre på annonsen, og i én ble visningene dyrere. Sjekk derfor nettsiden, tilbudet, sporingen og hvem som klikker før du bytter annonsene.
+Hovedårsaken da prisen steg10 tilfeller, juli–des. 2026
+Færre kjøpte eller tok kontakt etter klikket 6
+Færre klikket på annonsen 3
+Visningene ble dyrere 1
+Seks norske annonsekontoer på Facebook og Instagram.
+## Hvorfor blir Facebook-annonsene dyrere?
+Prisen per henvendelse eller salg er satt sammen av tre tall. Når den stiger, er det fordi minst ett av dem har blitt dårligere.
+Tallet | Vanlige grunner til at det blir dårligere | Gjør dette først
+Pris per 1 000 visninger stiger | Flere byr på de samme folkene, for eksempel rundt Black Friday. Eller målgruppen er blitt for smal | Sammenlign med resten av kontoen i de samme ukene. Har alt blitt dyrere, er det markedet og ikke annonsen
+Klikkraten faller | Folk har sett annonsen, eller Meta viser den til nye folk som bryr seg mindre | Lag en ny annonse med et annet bilde og en annen grunn til å kjøpe
+Andelen som kjøper eller tar kontakt faller | Tilbudet er over, noe er endret på siden, sporingen teller feil, eller annonsen får klikk fra folk som ikke skal kjøpe | Send inn skjemaet eller legg inn en ordre selv, og se om den telles
+Regn alltid på hele fireukersperioder. Med noen få salg i uka hopper prisen opp og ned av seg selv, uten at noe er galt.
+## Finn årsaken med dine egne tall
+Hent fire tall fra Ads Manager for de siste fire ukene og de fire ukene før: hva du brukte, visninger, klikk på lenken og antall henvendelser eller salg. Tallene som står der nå, er et eksempel.
+Kalkulator
+### Hva er det som har blitt dyrere?
+Tall | Fire uker før | Siste fire uker
+Brukt (kr) |  |
+Visninger |  |
+Klikk på lenken |  |
+Henvendelser eller salg |  |
+Pris per 1 000 visninger+8 %
+Klikkrate0 %
+Kjøper eller tar kontakt etter klikket−32 %
+Prisen gikk fra 250 til 400 kr (+60 %). Mest av det skyldes at færre kjøpte eller tok kontakt etter klikket. Sjekk siden, tilbudet og sporingen først.
+## Hva var årsaken i kontoene vi drev?
+Vi hentet uketall for alle annonsene i ti norske kontoer på Facebook og Instagram, fra 15. juni til 20. desember 2026. Det er 2 731 annonser og 1,93 millioner kroner. Så sammenlignet vi hver fireukersperiode med den forrige.
+Seks av kontoene hadde nok henvendelser eller salg til at det ga mening. Det ble 24 sammenligninger. Ti ganger steg prisen med 20 % eller mer, og tre ganger falt den like mye.
+Det som bidro mest da prisen steg | Nettbutikker | Bedrifter som får henvendelser | Til sammen
+Færre kjøpte eller tok kontakt etter klikket | 3 | 3 | 6
+Færre klikket på annonsen | 3 | 0 | 3
+Visningene ble dyrere | 0 | 1 | 1
+Ti tilfeller er lite, så ta det som en pekepinn. I fire av de seks øverste var fallet større enn det tilfeldigheter vanligvis gir. Vi flyttet også periodene med én, to og tre uker. Det som skjer etter klikket, var den vanligste årsaken hver gang.
+Tallene viser hvor det svikter, men ikke hvorfor. Færre salg etter klikket kan komme av siden, prisen eller sesongen. Sporingen kan også ha sluttet å telle alt. I tre av de seks tilfellene steg klikkraten med rundt 20 % eller mer samtidig. Da kan annonsene ha fått klikk fra folk som aldri skulle kjøpe, og da må du se på annonsen også.
+Hver periode måtte ha minst 15 henvendelser eller salg for å være med. Den største kontoen er holdt utenfor her fordi målingen ble lagt om i november.
+## Blir Facebook-annonser slitt ut?
+Ja, noen blir det. Vi fulgte 66 annonser og sammenlignet de to første ukene med uke fem til åtte. Ti av dem mistet mer enn 20 % av klikkraten, men de fleste holdt seg:
+ - Klikkraten holdt seg. Den steg for 36 av annonsene og falt for 30. Den midterste annonsen lå 3 % høyere enn i starten.
+ - Visningene ble dyrere. Den midterste annonsen betalte 17 % mer per visning. Resten av kontoen ble også dyrere i de samme ukene, med 9 %. En god del av økningen kom altså av høsten.
+ - Folk så dem ikke oftere. Hver person så samme annonse 1,5 ganger i uka i starten og 1,4 ganger i uke fem til åtte.
+Det er to ting å huske på her. Meta slutter ofte å vise svake annonser av seg selv. De som fortsatt går etter åtte uker, er derfor stort sett de gode. Og 42 av de 66 annonsene kom fra samme konto.
+Meta har sin egen grense. Når folk har sett den samme annonsen for mange ganger, kan du få varselet «Creative limited» eller «Creative fatigue» i kolonnen for levering. Det første betyr at resultatene koster mer enn for annonser du har kjørt før. Det andre betyr at de koster minst dobbelt så mye.
+Rådene om hvor mange ganger én person kan se annonsen, spriker. Dikom sier at du bør vurdere nytt innhold over 2,5 ganger. Shopify nevner 4 eller 5 for folk som ikke kjenner deg fra før. Se heller på klikkraten. Faller den mens frekvensen stiger, er det på tide med noe nytt.
+## Hvor lenge varer en Facebook-annonse?
+Rundt åtte uker for halvparten av annonsene som fikk skikkelig med penger. Vi så på 43 annonser som startet mellom 22. juni og 2. august 2026 og brukte minst 2 000 kr. Dem kunne vi følge i minst 20 uker. Så målte vi hvor lang tid det tok før 80 % av pengene var brukt:
+80 % av pengene var brukt innen | Annonser | Andel
+4 uker | 14 av 43 | 33 %
+8 uker | 23 av 43 | 53 %
+12 uker | 28 av 43 | 65 %
+Lenger enn 12 uker | 15 av 43 | 35 %
+Noen av annonsene stoppet vi selv, for eksempel fordi et salg var over. Tallene sier derfor hvor lenge annonsene var i bruk, og ikke nøyaktig når de sluttet å virke. Seks av de 43 gikk fortsatt da vi hentet tallene.
+De fleste kom aldri så langt. Av 1 028 nye annonser fra 22. juni til 27. september nådde bare 93 opp i 2 000 kr. Det er 9 av 100. Meta velger fort ut noen få og lar resten ligge. Derfor trenger du flere nye annonser i reserve lenge før den beste begynner å svikte. Hvor skjevt pengene fordeler seg, står i hvor mange annonser du trenger.
+## Hva gjør du når annonsene blir dyrere?
+ - Test sporingen. Send inn skjemaet eller legg inn en ordre selv. Sammenlign antallet i Ads Manager med innboksen eller ordresystemet for de samme ukene.
+ - Se etter endringer. Gikk et tilbud ut? Er siden endret, blitt tregere eller tom for varer? Skriv ned datoene og sammenlign dem med uka prisen steg.
+ - Finn tallet som ble dårligere. Bruk kalkulatoren over, og rett bare den tingen først.
+ - La den gamle annonsen gå mens du tester en ny. Meta skriver selv at det kan gi best resultat å la originalen stå på når du lager en ny. Den nye må være tydelig annerledes, med nytt bilde eller ny video.
+ - Legg inn nye annonser samlet. En ny annonse i et annonsesett starter læringsfasen på nytt. Da er prisen ofte høyere en stund. Meta sier at den vanligvis er over etter rundt 50 resultater på en uke.
+ - Vent før du dømmer. Gi endringen to til fire uker, og regn på nytt med de samme fire tallene.
+Faller salget etter klikket, hjelper det sjelden å øke budsjettet. Da betaler du for flere klikk til en side som ikke selger. Begynn med landingssiden og hvor mange av de besøkende som tar kontakt. Steg prisen i november, kan det være sesongen: nettbutikkene våre betalte 40 % mer per visning da enn i oktober.
+## Er det byrået som har sluttet å jobbe?
+Det kan være det. Annonser som er satt opp én gang og aldri fulgt opp, blir sjelden bedre. Still byrået tre spørsmål:
+ - Hvilke nye annonser har dere laget de siste fire ukene, og hvordan gikk de?
+ - Hvilket av de tre tallene er det som har blitt dårligere?
+ - Hva gjør dere med det, og når ser vi om det virket?
+Får du klare svar, er det grunn til å gi dem tid. Får du bare en rapport med visninger, kan du lese hvordan du bytter byrå uten å miste kontoen.
+Vi er selv et byrå, så les det med det i mente. Arcads holder til i Skien og lager annonsene, landingssidene og sporingen selv. Vi tar 5–10 % av verdien annonsene skaper og 0 kr fast. Du bør ha minst 30 000 kr i måneden til annonser. De pengene betaler du rett til Meta og Google uansett hvordan det går. Slik regnes prisen ut, og casene våre ligger her.
+## Se også
+ - Hva Facebook-annonsering koster i Norge
+ - Vi får leads, men de svarer ikke
+ - Slik driver vi Facebook og Instagram for kundene våre
+## Spørsmål og svar.
+### Hvorfor blir Facebook-annonsene mine dyrere?
+Fordi visningene koster mer, færre klikker, eller færre kjøper eller tar kontakt etter klikket. Vi fant ti tilfeller i norske annonsekontoer der prisen steg med 20 % eller mer (juli–desember 2026). I seks av dem var hovedårsaken at færre kjøpte eller tok kontakt etter klikket.
+### Hvor lenge kan en Facebook-annonse gå før den må byttes?
+Det finnes ingen fast grense. Vi fulgte 43 annonser i norske kontoer i minst 20 uker i 2026. Halvparten hadde brukt 80 % av pengene innen åtte uker, og en av tre holdt på i mer enn tolv. Bytt når klikkraten faller, og ikke etter kalenderen.
+### Hvordan ser jeg om annonsen er slitt ut?
+Klikkraten faller samtidig som hver person ser annonsen oftere. Meta kan også vise «Creative fatigue» i kolonnen for levering. Da har folk sett annonsen for mange ganger, og resultatene koster minst dobbelt så mye som for tidligere annonser.
+### Skal jeg slå av den gamle annonsen når jeg lager en ny?
+Vanligvis ikke med en gang. Meta skriver at det kan gi best resultat å la den gamle stå på. Slå den av når den nye har gått en stund og den gamle fortsatt er dyrere enn du tåler.
+### Hjelper det å øke budsjettet når prisen stiger?
+Sjelden. Er det siden, tilbudet eller sporingen som svikter, betaler du bare for flere klikk som ikke blir til noe. Finn årsaken først. Store endringer i budsjettet kan også starte læringsfasen på nytt.
+### Hvor mange nye Facebook-annonser trenger jeg?
+Flere enn du tror. Vi så på 1 028 nye annonser i norske kontoer sommeren og høsten 2026. Bare 93 av dem brukte 2 000 kr eller mer, altså 9 av 100. Har du lite budsjett, lag noen få som er tydelig forskjellige, i stedet for mange som ligner.
+
+---
+
 # Annonsere på Google: slik kommer du i gang uten å brenne penger | Arcads
 URL: https://arcads.no/artikler/annonsere-pa-google/
 
