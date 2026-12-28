@@ -198,11 +198,11 @@ Cal.config.forwardQueryParams = true;
   Cal.ns["30min"]("inline", {
     elementOrSelector:"#my-cal-inline-30min",
     config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
-    calLink: "arcads/30min",
+    calLink: "arcads/30min-en",
   });
 
   Cal.ns["30min"]("ui", {"theme":"light","hideEventTypeDetails":true,"layout":"month_view","cssVarsPerTheme":{"light":{"cal-brand":"#00a25a"}}});
-  Cal.ns["30min"]("on", {action:"bookingSuccessful", callback: function(){ try{ if(window.fbq) fbq('track','Schedule',{content_name:'cal-30min'}); }catch(e){} try{ if(window.gtag) gtag('event','schedule_booked',{method:'cal-booking'}); }catch(e){} }});
+  Cal.ns["30min"]("on", {action:"bookingSuccessful", callback: function(){ try{ if(window.fbq) fbq('track','Schedule',{content_name:'cal-30min-en'}); }catch(e){} try{ if(window.gtag) gtag('event','schedule_booked',{method:'cal-booking'}); }catch(e){} }});
 </script>
 </body>
 </html>
