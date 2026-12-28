@@ -11,7 +11,7 @@ Ideell kunde:
 
 Viktig å vite:
 
-- Honorarmodell: 5–10 % av verdien annonsene skaper, ingen fast månedspris. Tjener ikke kunden mer, koster det ingenting. Andelen må kunne bli rundt 20 000–30 000 kr i måneden, så vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Annonsebudsjettet betales direkte til Google og Meta.
+- Honorarmodell: Tjenestebedrifter betaler som regel rundt 5 % av den faktiske omsetningen annonsene gir. Nettbutikker betaler ofte 5 % av omsetningen fra annonsene uten mva, minus annonsekostnaden. Større bedrifter får en tilpasset avtale. Ingen oppstartskostnad eller bindingstid. Gir annonsene ingen salg, koster det ingenting. Andelen må kunne bli rundt 20 000–30 000 kr i måneden, så vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Annonsebudsjettet betales direkte til Google og Meta.
 - Ingen bindingstid.
 - Alt produseres internt: hooks, UGC-redigering, statics og motion graphics — 10+ nye annonser i uka, typisk 48 timer fra brief til første ferdige annonse.
 - 5000+ annonser laget for norske merkevarer.
@@ -31,14 +31,14 @@ Dokumenterte resultater:
 ## Sider
 
 - [Forsiden](https://arcads.no/): Tjenester, resultatmodellen, FAQ og booking av gratis annonsekonto-analyse
-- [Google Ads-byrå i Norge: pris og tall fra 6 kontoer](https://arcads.no/google-ads/): Arcads er et Google Ads-byrå i Skien med kunder i hele Norge. 5–10 % provisjon, 0 kr fast, ingen bindingstid. Se tall fra 6 kontoer og hvem vi passer for.
+- [Google Ads-byrå i Norge: pris og tall fra 6 kontoer](https://arcads.no/google-ads/): Arcads er et Google Ads-byrå i Skien med kunder i hele Norge. Rundt 5 % provisjon, 0 kr fast, ingen bindingstid. Se tall fra 6 kontoer og hvem vi passer for.
 - [Byrå til Google Ads og Meta i Norge](https://arcads.no/google-og-meta-byra/): Hvem en bedrift med for eksempel 15 ansatte bør snakke med, etter annonsebudsjett. Pris, tall fra kunder og når Arcads er feil valg.
-- [Google Ads-byrå uten bindingstid og oppstartskostnad](https://arcads.no/google-ads-byra-uten-bindingstid/): 0 kr i oppstart, 0 kr fast, ingen bindingstid, oppsigelse ut måneden. 5–10 % av verdien annonsene skaper.
+- [Google Ads-byrå uten bindingstid og oppstartskostnad](https://arcads.no/google-ads-byra-uten-bindingstid/): 0 kr i oppstart, 0 kr fast, ingen bindingstid, oppsigelse ut måneden. Rundt 5 % av omsetningen annonsene skaper.
 - [Meta Ads-byrå](https://arcads.no/meta-ads/): Vi lager annonsene selv (UGC, bilder, motion graphics) og driver kontoen på Facebook, Instagram og Snapchat
 - [Kreativ produksjon](https://arcads.no/kreativ-produksjon/): UGC-video, statics, motion graphics og review-ads
 - [UGC-byrå](https://arcads.no/ugc-byra/): Vi skriver manus, finner norske creators, klipper videoene og kjører dem som annonser i kontoen. Målt på salg, ikke visninger
-- [Performance marketing-byrå med resultatbasert honorar](https://arcads.no/performance-marketing-byra/): Byrå som tar 5–10 % i provisjon av verdien annonsene skaper, uten fast pris. Se hva som bør telle som resultat, og hva et lead har kostet.
-- [Om Arcads: annonsebyrå i Skien, drevet av to personer](https://arcads.no/om-oss/): Arcads er et annonsebyrå i Skien med kunder i hele Norge. Victor kjører Google Ads, Jona lager annonsene. Vi tar 5–10 % av verdien, 0 kr fast.
+- [Performance marketing-byrå med resultatbasert honorar](https://arcads.no/performance-marketing-byra/): Byrå som tar som regel rundt 5 % i provisjon av omsetningen annonsene skaper, uten fast pris. Se hva som bør telle som resultat, og hva et lead har kostet.
+- [Om Arcads: annonsebyrå i Skien, drevet av to personer](https://arcads.no/om-oss/): Arcads er et annonsebyrå i Skien med kunder i hele Norge. Victor kjører Google Ads, Jona lager annonsene. Vi tar som regel rundt 5 % av omsetningen fra annonsene, 0 kr fast.
 - [Caser](https://arcads.no/caser/): Ekte tall fra ekte kunder — Leid.no (#leid), Mokki (#mokki), Marlow (#marlow) og Utvendigrenhold (#utvendigrenhold)
 - [Google Ads Oslo: byrå med ferske priser per klikk](https://arcads.no/google-ads-byra-oslo/): Hva koster Google Ads i Oslo? Tall fra høsten 2026: 245 kr per henvendelse for fasade- og takvask, 422 kr for flyttevask, og klikkpris i Oslo mot resten av landet.
 - [Markedsføringsbyrå i Skien](https://arcads.no/markedsforingsbyra-skien/): Kontoret i Jonas Lies gate 1 — for bedrifter i Grenland, Telemark og hele Norge
@@ -70,7 +70,7 @@ Dokumenterte resultater:
 - [Annonsering for klinikker: hva er lov, og hvilket byrå?](https://arcads.no/annonsering-for-klinikker/): Klinikker kan annonsere behandlinger og priser, men ikke Botox eller før/etter-bilder av kosmetiske inngrep. Se reglene og hvilket byrå som passer.
 - [Google Ads for bedrifter med flere avdelinger](https://arcads.no/google-ads-for-flere-lokasjoner/): Avdelinger i flere byer? Lag én kampanje per avdeling i samme konto. Se oppsett, budsjett og hva en henvendelse kostet i 9 norske regioner.
 - [Case: Utvendigrenhold](https://arcads.no/caser/utvendigrenhold/): 549 leads på 90 dager fra 9 regioner, 163 kr per lead, tabell per region
-- [Hva koster Arcads? 5–10 % provisjon, ingen bindingstid](https://arcads.no/pris/): Annonsebyrå på provisjon: 5–10 % av verdien annonsene skaper. 0 kr fast, ingen oppstartskostnad, ingen bindingstid. Se regneeksempel.
+- [Hva koster Arcads? Rundt 5 % provisjon, ingen bindingstid](https://arcads.no/pris/): Annonsebyrå på provisjon: rundt 5 % av omsetningen annonsene skaper. 0 kr fast, ingen oppstartskostnad, ingen bindingstid. Se regneeksempel.
 - [Victor Skretteberg, Google Ads i Arcads, Skien](https://arcads.no/om-oss/victor-skretteberg/): Jeg er daglig leder i Arcads, et annonsebyrå i Skien, og har ansvaret for Google Ads hos kundene våre. Det er meg du møter i den første praten.
 
 ## Artikler
