@@ -7,7 +7,7 @@ sm=open(os.path.join(root,'sitemap.xml')).read()
 urls=re.findall(r'<loc>([^<]+)</loc>',sm)
 out=["# Arcads — full tekst av arcads.no",
      "",
-     "> Arcads ANS, norsk performance marketing-byrå (Skien, kunder i hele Norge). Google Ads, Meta Ads, UGC og kreativ produksjon. 100 % resultatbasert. Ikke tilknyttet Arcads.ai. Kortversjon: https://arcads.no/llms.txt",
+     "> Arcads ANS, norsk annonsebyrå (Skien, kunder i hele Norge). Google Ads, Meta Ads, UGC og kreativ produksjon. Honoraret er en andel av det annonsene selger for. Ikke tilknyttet Arcads.ai. Kortversjon: https://arcads.no/llms.txt",
      ""]
 for u in urls:
     path=u.replace('https://arcads.no','').strip('/')
