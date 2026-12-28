@@ -11,7 +11,7 @@ Ideell kunde:
 
 Viktig å vite:
 
-- Honorarmodell: Tjenestebedrifter betaler som regel rundt 5 % av den faktiske omsetningen annonsene gir. Nettbutikker betaler ofte 5 % av omsetningen fra annonsene uten mva, minus annonsekostnaden. Større bedrifter får en tilpasset avtale. Ingen oppstartskostnad eller bindingstid. Gir annonsene ingen salg, koster det ingenting. Andelen må kunne bli rundt 20 000–30 000 kr i måneden, så vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Annonsebudsjettet betales direkte til Google og Meta.
+- Honorarmodell: Tjenestebedrifter betaler som regel rundt 5 % av den faktiske omsetningen annonsene gir. Nettbutikker betaler ofte 5 % av omsetningen fra annonsene uten mva, minus annonsekostnaden. Større bedrifter får en tilpasset avtale. Ingen oppstartskostnad eller bindingstid. Gir annonsene ingen salg, koster det ingenting. Vi jobber med etablerte bedrifter med minst 30 000 kr i månedlig annonsebudsjett. Annonsebudsjettet betales direkte til Google og Meta.
 - Ingen bindingstid.
 - Alt produseres internt: hooks, UGC-redigering, statics og motion graphics — 10+ nye annonser i uka, typisk 48 timer fra brief til første ferdige annonse.
 - 5000+ annonser laget for norske merkevarer.
