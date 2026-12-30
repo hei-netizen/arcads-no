@@ -353,9 +353,14 @@ try{var o=JSON.parse(ss(KEY)||'{}');F.forEach(function(n){if(o[n]&&!f[n].value)f
 budgetUI();
 function save(){var o={};F.forEach(function(n){o[n]=v(n);});ss(KEY,JSON.stringify(o));}
 function onEdit(e){touched=true;save();if(f[e.target.name]&&CHECK[e.target.name]&&e.target.classList.contains('bad')&&!CHECK[e.target.name]())err(e.target.name,'');
- if(!started){started=true;try{if(window.fbq)fbq('trackCustom','LeadStart',{content_name:SRC});}catch(x){}ga('lead_start');}}
+ if(!started){started=true;tell('startet');try{if(window.fbq)fbq('trackCustom','LeadStart',{content_name:SRC});}catch(x){}ga('lead_start');}}
 f.addEventListener('input',onEdit);f.addEventListener('focusin',function(){touched=true;});
 f.budget.addEventListener('change',function(){err('budget','');budgetUI(true);});
+/* Anonym teller: bare antall per dag. Ingen cookies, ingen ID, ingen persondata. */
+var TELT={};function tell(h){if(TELT[h])return;TELT[h]=1;if(LOKAL){console.log('TELLER',h,KILDE);return;}if(navigator.webdriver)return;
+ try{fetch('https://wzgjpwzyazmchipikotp.supabase.co/rest/v1/rpc/lp_tell',{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'application/json',apikey:'sb_publishable_Q6iWDRC3wtLHEx5gOmQ22w_lIZ45GDX'},body:JSON.stringify({p_side:'gratis-annonser',p_hendelse:h,p_kilde:KILDE})}).catch(function(){});}catch(x){}}
+var KILDE=(function(){var q=new URLSearchParams(location.search),m=/^victor_([123])_/.exec(q.get('utm_content')||'');return m?'video-'+m[1]:q.get('utm_source')==='meta'?'meta-annet':'annet';})();
+function apnet(){if(document.visibilityState==='visible')tell('apnet');}apnet();document.addEventListener('visibilitychange',apnet);
 function send(p){var q=new URLSearchParams(p),ok=false;try{ok=navigator.sendBeacon&&navigator.sendBeacon(HOOK,q);}catch(x){}
  if(!ok)fetch(HOOK,{method:'POST',mode:'no-cors',keepalive:true,body:q}).catch(function(){});}
 function done(first,low){f.hidden=true;document.getElementById('bookStep').hidden=false;var h=document.getElementById('bookThanks');h.textContent=first?'Takk, '+first+'!':'Takk!';h.focus({preventScroll:true});card.scrollIntoView({block:'start'});if(!low&&window.arcadsInitCal&&!LOKAL)arcadsInitCal();}
@@ -369,12 +374,14 @@ f.addEventListener('submit',function(e){
   var u={subject:'Under 25k · Arcads gratis annonser',lead_source:'arcads-under-20k',name:v('name'),company_name:d,website:d,comment:'[Under 25 000 kr i måneden. Er ikke lovet annonser.]',
    service:'',area:'',usp:'',phone:'',email:v('email'),industry:'',budget:b,goal:'',qualified:'nei',page_url:location.href,user_agent:navigator.userAgent};
   save();ss('arcads_lead_done','1');document.getElementById('bookText').textContent='Victor ser på det du sendte, og svarer på e-post hvis vi kan hjelpe.';document.getElementById('my-cal-inline-30min').hidden=true;
+  tell('sendt-under-25k');
   if(LOKAL)console.log('LOKAL, ikke sendt',JSON.stringify(u));else{send(u);ga('lead_under_20k');}
   done(first,true);return;}
  var p={subject:'Nytt lead · Arcads gratis annonser (leadmagnet)',lead_source:SRC,name:v('name'),company_name:d,website:d,
   comment:'[3 gratis annonser]\nVil ha flere kunder på: '+v('service')+'\n(Firmanavn og bransje er ikke spurt om i skjemaet, se nettsiden)',
   service:v('service'),area:'',usp:'',phone:v('phone'),email:v('email'),industry:'',budget:b,goal:'',qualified:'ja',page_url:location.href,user_agent:navigator.userAgent};
  save();ss('arcads_lead_done','1');
+ tell('sendt');
  if(LOKAL){console.log('LOKAL, ikke sendt',JSON.stringify(p));done(first);return;}
  send(p);
  try{if(window.fbq)fbq('track','Lead',{content_name:SRC,status:b,qualified:'ja'});}catch(x){}
