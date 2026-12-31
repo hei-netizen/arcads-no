@@ -1,0 +1,101 @@
+<!doctype html><html lang="nb"><head><meta charset="utf-8"><!-- arcads-demo: annonseside, ingen landingsside -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Annonsene til Et Friere Liv</title>
+<link rel="icon" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FCFBF9;--paper:#FFF;--ink:#071812;--deep:#11271F;--muted:#5C5F5A;--line:#E9E7E0;--green-text:#0E7A48}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Geist",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%;overflow-x:hidden}
+img,video{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.nav img{height:26px;width:auto}
+.nav a{font-size:15px;font-weight:500;border-bottom:1px solid currentColor}
+.topp{padding:44px 0 52px;text-align:center}
+h1{font-size:clamp(38px,5vw,64px);font-weight:600;letter-spacing:-.035em;line-height:1.03;text-wrap:balance;max-width:15ch;margin:0 auto;overflow-wrap:break-word}
+.topp p{font-size:18px;color:var(--muted);margin-top:16px}
+.scene{position:relative;padding-bottom:88px}
+.scene::before{content:"";position:absolute;inset:-60px 0 0;background-image:radial-gradient(circle,#D9D7CF 1px,transparent 1.2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 45%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 60% 60% at 50% 45%,#000 30%,transparent 100%);pointer-events:none}
+.rad{position:relative;display:grid;grid-template-columns:repeat(3,332px);justify-content:center;gap:44px;align-items:start}
+.rad>div:nth-child(2){margin-top:44px}
+.tlf{width:332px;height:722px;border-radius:50px;background:#0b0c0c;padding:9px;box-shadow:0 0 0 1px #33363a,0 40px 70px -34px rgba(17,39,31,.55)}
+.skj{height:100%;border-radius:41px;background:#fff;overflow:hidden;position:relative;display:flex;flex-direction:column;font-family:-apple-system,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#080809;font-size:14px;line-height:1.36}
+.stat{flex:0 0 42px;display:flex;align-items:center;justify-content:space-between;padding:4px 24px 0 28px;font-size:14px;font-weight:600}
+.stat i{width:23px;height:11px;border:1px solid currentColor;border-radius:3.5px;padding:1.5px;opacity:.85}.stat i::before{content:"";display:block;height:100%;width:72%;background:currentColor;border-radius:1.5px}
+.app{flex:0 0 40px;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.fbl{font-size:23px;font-weight:800;letter-spacing:-.05em;color:#0866ff}.igl{font-size:20px;font-weight:700;letter-spacing:-.04em}
+.app svg,.ikon svg,.fbk svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hvem{display:flex;align-items:center;gap:9px;padding:9px 12px}
+.av{width:36px;height:36px;border-radius:50%;border:1px solid #e2e4e8;background:#fff;object-fit:contain;flex:0 0 auto;display:grid;place-items:center;font-weight:700}
+.hvem b{display:block;font-size:14px;font-weight:600;line-height:1.2}.hvem small{font-size:12px;color:#65686c}
+.pkt{margin-left:auto;letter-spacing:1px;font-weight:700;color:#65686c}
+.txt{padding:0 12px 8px}.txt span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.txt.apen span{display:block;white-space:pre-line}.txt.apen button{display:none}.txt button{color:#65686c;font-weight:500;padding:1px 0}
+.rull{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none}.rull::-webkit-scrollbar{display:none}
+.rull>img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.lenke{display:flex;align-items:center;gap:10px;background:#f0f2f5;padding:9px 12px}
+.lenke div{min-width:0;flex:1}.lenke small{display:block;font-size:12px;color:#65686c}.lenke b{display:block;font-weight:600;line-height:1.25}
+.lenke em{font-style:normal;font-weight:600;background:#dfe2e7;border-radius:7px;padding:8px 12px;white-space:nowrap}
+.fbk{display:flex;justify-content:space-around;padding:9px 6px;color:#65686c;font-size:13px;font-weight:500}.fbk span{display:flex;align-items:center;gap:6px}.fbk svg{width:18px;height:18px}
+.igk{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;font-weight:600;border-bottom:1px solid #eceef0}
+.ikon{display:flex;gap:14px;padding:10px 12px 8px}.ikon svg:last-child{margin-left:auto}
+.txt b{font-weight:600}
+.reel{background:#000;color:#fff}.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;flex:0 0 auto}
+.reel .hvem{padding:12px 14px 7px}.reel .txt{padding:0 16px}.reel .txt button{color:#b4b7bb}.reel .txt.apen{position:absolute;left:0;right:0;bottom:0;background:#000;padding:16px 16px 30px}.reel .hvem small{color:#b4b7bb}.reel .av{border:0}
+.reel .hvem em{margin-left:auto;font-style:normal;font-weight:600;font-size:13px;background:#fff;color:#000;border-radius:8px;padding:8px 13px;white-space:nowrap}
+.lyd{position:absolute;right:14px;top:14px;background:rgba(0,0,0,.72);color:#fff;border-radius:99px;font-size:13px;font-weight:600;padding:8px 14px}
+.under{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:22px;font-size:15px}
+.under a,.under button{font-weight:500;border-bottom:1px solid #b9bcb5;padding:5px 0 2px}.under a:hover,.under button:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--green-text);outline-offset:3px}
+html{scroll-behavior:smooth}
+.slutt{border-top:1px solid var(--line);padding:72px 0 88px;scroll-margin-top:8px}
+.slutt .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto 1fr;gap:28px 56px;align-items:start}.cal{grid-column:2;grid-row:1/3}
+.hei img{width:104px;height:104px;border-radius:50%;object-fit:cover;margin-bottom:22px}
+.hei h2{font-size:34px;font-weight:600;letter-spacing:-.03em;line-height:1.08}.hei p{color:var(--muted);margin-top:12px;font-size:17px}
+.hei ul{list-style:none;margin:20px 0 4px;border-top:1px solid var(--line)}.hei li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.bevis{padding:0 0 84px;text-align:center}.bevis blockquote p{font-size:clamp(24px,3vw,36px);font-weight:500;letter-spacing:-.025em;line-height:1.2;max-width:25em;margin:0 auto;text-wrap:balance}
+.bevis footer{margin-top:20px;color:var(--muted)}.bevis footer b{color:var(--ink);font-weight:600}
+.stj{margin-top:48px;font-weight:500}.stj i{font-style:normal;color:#F5A524;letter-spacing:1px;margin-right:4px}
+.bevis ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px 52px;margin-top:24px}.bevis li img{height:30px;width:auto;max-width:140px;object-fit:contain}
+.skriv{display:grid;gap:8px;justify-items:start}.skriv b{font-weight:600}.skriv a{font-weight:500;border-bottom:1px solid #b9bcb5}.skriv a:hover{border-color:var(--ink)}
+.cal{min-height:480px;position:relative}#cal{position:relative;z-index:1;width:100%;min-height:480px;overflow:hidden}
+.reserve{position:absolute;left:50%;top:200px;transform:translateX(-50%);background:var(--deep);color:#fff;border-radius:99px;padding:15px 26px;font-weight:500}.cal.klar .reserve{display:none}
+@media(max-width:960px){.slutt .wrap{grid-template-columns:1fr;grid-template-rows:none;gap:32px}.cal{grid-column:1;grid-row:auto}.skriv{order:3}}
+@media(max-width:1120px){.rad{grid-template-columns:332px;gap:56px}.rad>div:nth-child(2){margin-top:0}}
+@media(max-width:700px){.wrap{padding:0 16px}.topp{padding:28px 0 36px}.slutt{padding:52px 0 56px}.bevis{padding-bottom:60px}.bevis ul{gap:24px 34px}.bevis li img{height:25px;max-width:112px}.cal{margin:0 -8px}}
+</style><!-- Microsoft Clarity (prosjekt «Arcads» y2br1kx6o7) -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "y2br1kx6o7");
+</script>
+</head><body>
+<header><div class="wrap nav"><img src="/logos/arcads-logo.png" alt="Arcads" width="800" height="132"><a href="#mote">Ta en prat</a></div></header>
+<main>
+<div class="wrap topp"><h1>Annonsene til Et Friere Liv</h1><p>Slik ser de ut på mobilen. De er deres uansett.</p></div>
+<div class="scene"><div class="rad"></div></div>
+<section class="bevis"><div class="wrap"><blockquote><p>«Jeg har jobbet med 6-7 andre byråer før vi ble anbefalt Arcads. Det er en tidsepoke før og etter vi startet samarbeid med de.»</p><footer><b>Thommy Tellefsen</b>, daglig leder i Leid.no</footer></blockquote><div class="stj"><i aria-hidden="true">★★★★★</i> 5,0 på Google</div><ul><li><img loading="lazy" src="/logos/utvendigrenhold.png" alt="Utvendig Renhold"></li><li><img loading="lazy" src="/logos/mokki.png" alt="Mokki"></li><li><img loading="lazy" src="/logos/leid.svg" alt="Leid.no"></li><li><img loading="lazy" src="/logos/qualipet.svg" alt="QualiPet"></li><li><img loading="lazy" src="/logos/badstugutta.png" alt="Badstugutta"></li><li><img loading="lazy" src="/logos/frifor.png" alt="Frifor"></li></ul></div></section>
+</main>
+<section class="slutt" id="mote"><div class="wrap">
+<div class="hei"><img src="/img/victor-hero.webp" alt="Victor" width="240" height="240"><h2>Vil dere ha dem ut?</h2><p>Finn en tid, så tar vi det sammen. Det tar 30 minutter.</p>
+<ul><li>Vi ser på annonsene, og dere sier hva dere vil endre.</li><li>Jeg viser hvordan vi ville kjørt dem, og hva det koster.</li><li>Dere bestemmer dere etterpå.</li></ul><p>Hilsen Victor</p></div>
+<div class="skriv"><b>Heller skrive?</b><a href="https://wa.me/4746775530" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:victor@arcads.no">victor@arcads.no</a></div>
+<div class="cal"><div id="cal"></div><a class="reserve" href="https://cal.com/arcads/30min" target="_blank" rel="noopener">Åpne kalenderen</a></div>
+</div></section>
+<script>
+document.querySelectorAll('.txt button').forEach(function(b){var s=b.previousElementSibling;if(s.scrollHeight<=s.clientHeight+2)b.hidden=true;b.onclick=function(){b.parentNode.classList.add('apen')}});
+document.querySelectorAll('[data-tekst]').forEach(function(b){b.onclick=function(){navigator.clipboard.writeText(b.dataset.tekst).then(function(){var t=b.textContent;b.textContent='Kopiert';setTimeout(function(){b.textContent=t},1500)})}});
+document.querySelectorAll('.lyd').forEach(function(b){var v=b.parentNode.querySelector('video');b.onclick=function(){v.muted=!v.muted;if(!v.muted)v.currentTime=0;v.play();b.textContent=v.muted?'Lyd på':'Lyd av'}});
+// Kalenderen lastes først når leseren nærmer seg den. Svarer ikke cal.com, står «Åpne kalenderen» igjen.
+(function(){var boks=document.querySelector('.cal'),startet=false;function start(){if(startet)return;startet=true;
+(function(C,A,L){var p=function(a,ar){a.q.push(ar)};var d=C.document;C.Cal=C.Cal||function(){var cal=C.Cal;var ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];d.head.appendChild(d.createElement("script")).src=A;cal.loaded=true}if(ar[0]===L){var api=function(){p(api,arguments)};var ns=ar[1];api.q=api.q||[];if(typeof ns==="string"){cal.ns[ns]=cal.ns[ns]||api;p(cal.ns[ns],ar);p(cal,["initNamespace",ns])}else p(cal,ar);return}p(cal,ar)}})(window,"https://app.cal.com/embed/embed.js","init");
+Cal("init","30min",{origin:"https://app.cal.com"});
+Cal.ns["30min"]("inline",{elementOrSelector:"#cal",calLink:"arcads/30min",config:{layout:"month_view",theme:"light"}});
+Cal.ns["30min"]("ui",{theme:"light",cssVarsPerTheme:{light:{"cal-brand":"#11271F"}},hideEventTypeDetails:true,layout:"month_view"});
+Cal.ns["30min"]("on",{action:"linkReady",callback:function(){boks.classList.add('klar')}})}
+if(!('IntersectionObserver' in window))return start();
+new IntersectionObserver(function(x,o){if(x[0].isIntersecting){o.disconnect();start()}},{rootMargin:'900px'}).observe(boks)})();
+</script></body></html>
