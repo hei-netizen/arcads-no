@@ -19,14 +19,14 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-ads/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/google-ads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/en/google-ads/</loc>
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-ads/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/google-ads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads/"/>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/meta-ads/</loc>
@@ -103,14 +103,14 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/markedsforingsbyra-skien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/markedsforingsbyra-skien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/markedsforingsbyra-skien/"/>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/en/markedsforingsbyra-skien/</loc>
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/markedsforingsbyra-skien/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/markedsforingsbyra-skien/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/markedsforingsbyra-skien/"/>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/artikler/</loc>
@@ -481,14 +481,14 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/markedsforing-for-handverkere/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/markedsforing-for-handverkere/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/markedsforing-for-handverkere/"/>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/en/markedsforing-for-handverkere/</loc>
     <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/markedsforing-for-handverkere/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/markedsforing-for-handverkere/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/markedsforing-for-handverkere/"/>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/markedsforing-for-regnskapsforere/</loc>
@@ -587,6 +587,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/google-ads-byra-oslo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads-byra-oslo/"/>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://arcads.no/google-ads-byra-telemark/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-ads-byra-telemark/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/google-ads-byra-telemark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads-byra-telemark/"/>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://arcads.no/en/google-ads-byra-telemark/</loc>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://arcads.no/google-ads-byra-telemark/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arcads.no/en/google-ads-byra-telemark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arcads.no/google-ads-byra-telemark/"/>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://arcads.no/artikler/motion-annonser-med-ai/</loc>
